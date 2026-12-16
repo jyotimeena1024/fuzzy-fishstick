@@ -3,5 +3,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 project_b/data/raw/
-project_b/data/full/
 .claude/
