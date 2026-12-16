@@ -1,0 +1,10423 @@
+{
+"new-threshold-3L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 374999,
+"taxable_income": 299999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 374999,
+"taxable_income": 324999,
+"tax_before_rebate": 3749,
+"rebate": 3749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 374999,
+"taxable_income": 299999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 374999,
+"taxable_income": 324999,
+"tax_before_rebate": 3749,
+"rebate": 3749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"new-threshold-3L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 375000,
+"taxable_income": 300000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 375000,
+"taxable_income": 325000,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 375000,
+"taxable_income": 300000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 375000,
+"taxable_income": 325000,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"new-threshold-3L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 375001,
+"taxable_income": 300001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 375001,
+"taxable_income": 325001,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 375001,
+"taxable_income": 300001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 375001,
+"taxable_income": 325001,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"new-threshold-4L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 474999,
+"taxable_income": 399999,
+"tax_before_rebate": 4999,
+"rebate": 4999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 474999,
+"taxable_income": 424999,
+"tax_before_rebate": 8749,
+"rebate": 8749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 474999,
+"taxable_income": 399999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 474999,
+"taxable_income": 424999,
+"tax_before_rebate": 8749,
+"rebate": 8749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"new-threshold-4L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 475000,
+"taxable_income": 400000,
+"tax_before_rebate": 5000,
+"rebate": 5000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 475000,
+"taxable_income": 425000,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 475000,
+"taxable_income": 400000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 475000,
+"taxable_income": 425000,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"new-threshold-4L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 475001,
+"taxable_income": 400001,
+"tax_before_rebate": 5000,
+"rebate": 5000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 475001,
+"taxable_income": 425001,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 475001,
+"taxable_income": 400001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 475001,
+"taxable_income": 425001,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"new-threshold-7L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 774999,
+"taxable_income": 699999,
+"tax_before_rebate": 19999,
+"rebate": 19999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 774999,
+"taxable_income": 724999,
+"tax_before_rebate": 57499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2299,
+"total": 59798
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 774999,
+"taxable_income": 699999,
+"tax_before_rebate": 14999,
+"rebate": 14999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 774999,
+"taxable_income": 724999,
+"tax_before_rebate": 57499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2299,
+"total": 59798
+}
+}
+},
+"new-threshold-7L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 775000,
+"taxable_income": 700000,
+"tax_before_rebate": 20000,
+"rebate": 20000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 775000,
+"taxable_income": 725000,
+"tax_before_rebate": 57500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2300,
+"total": 59800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 775000,
+"taxable_income": 700000,
+"tax_before_rebate": 15000,
+"rebate": 15000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 775000,
+"taxable_income": 725000,
+"tax_before_rebate": 57500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2300,
+"total": 59800
+}
+}
+},
+"new-threshold-7L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 775001,
+"taxable_income": 700001,
+"tax_before_rebate": 20000,
+"rebate": 19999,
+"surcharge": 0,
+"cess": 0,
+"total": 1
+},
+"old": {
+"net_salary_entered": 775001,
+"taxable_income": 725001,
+"tax_before_rebate": 57500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2300,
+"total": 59800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 775001,
+"taxable_income": 700001,
+"tax_before_rebate": 15000,
+"rebate": 15000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 775001,
+"taxable_income": 725001,
+"tax_before_rebate": 57500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2300,
+"total": 59800
+}
+}
+},
+"new-threshold-8L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 874999,
+"taxable_income": 799999,
+"tax_before_rebate": 29999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1199,
+"total": 31198
+},
+"old": {
+"net_salary_entered": 874999,
+"taxable_income": 824999,
+"tax_before_rebate": 77499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3099,
+"total": 80598
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 874999,
+"taxable_income": 799999,
+"tax_before_rebate": 19999,
+"rebate": 19999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 874999,
+"taxable_income": 824999,
+"tax_before_rebate": 77499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3099,
+"total": 80598
+}
+}
+},
+"new-threshold-8L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 875000,
+"taxable_income": 800000,
+"tax_before_rebate": 30000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1200,
+"total": 31200
+},
+"old": {
+"net_salary_entered": 875000,
+"taxable_income": 825000,
+"tax_before_rebate": 77500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3100,
+"total": 80600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 875000,
+"taxable_income": 800000,
+"tax_before_rebate": 20000,
+"rebate": 20000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 875000,
+"taxable_income": 825000,
+"tax_before_rebate": 77500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3100,
+"total": 80600
+}
+}
+},
+"new-threshold-8L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 875001,
+"taxable_income": 800001,
+"tax_before_rebate": 30000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1200,
+"total": 31200
+},
+"old": {
+"net_salary_entered": 875001,
+"taxable_income": 825001,
+"tax_before_rebate": 77500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3100,
+"total": 80600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 875001,
+"taxable_income": 800001,
+"tax_before_rebate": 20000,
+"rebate": 20000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 875001,
+"taxable_income": 825001,
+"tax_before_rebate": 77500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3100,
+"total": 80600
+}
+}
+},
+"new-threshold-10L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1074999,
+"taxable_income": 999999,
+"tax_before_rebate": 49999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1999,
+"total": 51998
+},
+"old": {
+"net_salary_entered": 1074999,
+"taxable_income": 1024999,
+"tax_before_rebate": 119999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4799,
+"total": 124798
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1074999,
+"taxable_income": 999999,
+"tax_before_rebate": 39999,
+"rebate": 39999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1074999,
+"taxable_income": 1024999,
+"tax_before_rebate": 119999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4799,
+"total": 124798
+}
+}
+},
+"new-threshold-10L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1075000,
+"taxable_income": 1000000,
+"tax_before_rebate": 50000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2000,
+"total": 52000
+},
+"old": {
+"net_salary_entered": 1075000,
+"taxable_income": 1025000,
+"tax_before_rebate": 120000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4800,
+"total": 124800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1075000,
+"taxable_income": 1000000,
+"tax_before_rebate": 40000,
+"rebate": 40000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1075000,
+"taxable_income": 1025000,
+"tax_before_rebate": 120000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4800,
+"total": 124800
+}
+}
+},
+"new-threshold-10L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1075001,
+"taxable_income": 1000001,
+"tax_before_rebate": 50000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2000,
+"total": 52000
+},
+"old": {
+"net_salary_entered": 1075001,
+"taxable_income": 1025001,
+"tax_before_rebate": 120000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4800,
+"total": 124800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1075001,
+"taxable_income": 1000001,
+"tax_before_rebate": 40000,
+"rebate": 40000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1075001,
+"taxable_income": 1025001,
+"tax_before_rebate": 120000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4800,
+"total": 124800
+}
+}
+},
+"new-threshold-12L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1274999,
+"taxable_income": 1199999,
+"tax_before_rebate": 79999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3199,
+"total": 83198
+},
+"old": {
+"net_salary_entered": 1274999,
+"taxable_income": 1224999,
+"tax_before_rebate": 179999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7199,
+"total": 187198
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1274999,
+"taxable_income": 1199999,
+"tax_before_rebate": 59999,
+"rebate": 59999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1274999,
+"taxable_income": 1224999,
+"tax_before_rebate": 179999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7199,
+"total": 187198
+}
+}
+},
+"new-threshold-12L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1275000,
+"taxable_income": 1200000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+},
+"old": {
+"net_salary_entered": 1275000,
+"taxable_income": 1225000,
+"tax_before_rebate": 180000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7200,
+"total": 187200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1275000,
+"taxable_income": 1200000,
+"tax_before_rebate": 60000,
+"rebate": 60000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1275000,
+"taxable_income": 1225000,
+"tax_before_rebate": 180000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7200,
+"total": 187200
+}
+}
+},
+"new-threshold-12L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1275001,
+"taxable_income": 1200001,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+},
+"old": {
+"net_salary_entered": 1275001,
+"taxable_income": 1225001,
+"tax_before_rebate": 180000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7200,
+"total": 187200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1275001,
+"taxable_income": 1200001,
+"tax_before_rebate": 60000,
+"rebate": 59999,
+"surcharge": 0,
+"cess": 0,
+"total": 1
+},
+"old": {
+"net_salary_entered": 1275001,
+"taxable_income": 1225001,
+"tax_before_rebate": 180000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7200,
+"total": 187200
+}
+}
+},
+"new-threshold-15L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1574999,
+"taxable_income": 1499999,
+"tax_before_rebate": 139999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5599,
+"total": 145598
+},
+"old": {
+"net_salary_entered": 1574999,
+"taxable_income": 1524999,
+"tax_before_rebate": 269999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10799,
+"total": 280798
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1574999,
+"taxable_income": 1499999,
+"tax_before_rebate": 104999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4199,
+"total": 109198
+},
+"old": {
+"net_salary_entered": 1574999,
+"taxable_income": 1524999,
+"tax_before_rebate": 269999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10799,
+"total": 280798
+}
+}
+},
+"new-threshold-15L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1575000,
+"taxable_income": 1500000,
+"tax_before_rebate": 140000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5600,
+"total": 145600
+},
+"old": {
+"net_salary_entered": 1575000,
+"taxable_income": 1525000,
+"tax_before_rebate": 270000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10800,
+"total": 280800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1575000,
+"taxable_income": 1500000,
+"tax_before_rebate": 105000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4200,
+"total": 109200
+},
+"old": {
+"net_salary_entered": 1575000,
+"taxable_income": 1525000,
+"tax_before_rebate": 270000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10800,
+"total": 280800
+}
+}
+},
+"new-threshold-15L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1575001,
+"taxable_income": 1500001,
+"tax_before_rebate": 140000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5600,
+"total": 145600
+},
+"old": {
+"net_salary_entered": 1575001,
+"taxable_income": 1525001,
+"tax_before_rebate": 270000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10800,
+"total": 280800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1575001,
+"taxable_income": 1500001,
+"tax_before_rebate": 105000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4200,
+"total": 109200
+},
+"old": {
+"net_salary_entered": 1575001,
+"taxable_income": 1525001,
+"tax_before_rebate": 270000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10800,
+"total": 280800
+}
+}
+},
+"new-threshold-16L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1674999,
+"taxable_income": 1599999,
+"tax_before_rebate": 169999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6799,
+"total": 176798
+},
+"old": {
+"net_salary_entered": 1674999,
+"taxable_income": 1624999,
+"tax_before_rebate": 299999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11999,
+"total": 311998
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1674999,
+"taxable_income": 1599999,
+"tax_before_rebate": 119999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4799,
+"total": 124798
+},
+"old": {
+"net_salary_entered": 1674999,
+"taxable_income": 1624999,
+"tax_before_rebate": 299999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11999,
+"total": 311998
+}
+}
+},
+"new-threshold-16L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1675000,
+"taxable_income": 1600000,
+"tax_before_rebate": 170000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6800,
+"total": 176800
+},
+"old": {
+"net_salary_entered": 1675000,
+"taxable_income": 1625000,
+"tax_before_rebate": 300000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12000,
+"total": 312000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1675000,
+"taxable_income": 1600000,
+"tax_before_rebate": 120000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4800,
+"total": 124800
+},
+"old": {
+"net_salary_entered": 1675000,
+"taxable_income": 1625000,
+"tax_before_rebate": 300000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12000,
+"total": 312000
+}
+}
+},
+"new-threshold-16L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1675001,
+"taxable_income": 1600001,
+"tax_before_rebate": 170000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6800,
+"total": 176800
+},
+"old": {
+"net_salary_entered": 1675001,
+"taxable_income": 1625001,
+"tax_before_rebate": 300000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12000,
+"total": 312000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1675001,
+"taxable_income": 1600001,
+"tax_before_rebate": 120000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4800,
+"total": 124800
+},
+"old": {
+"net_salary_entered": 1675001,
+"taxable_income": 1625001,
+"tax_before_rebate": 300000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12000,
+"total": 312000
+}
+}
+},
+"new-threshold-20L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2074999,
+"taxable_income": 1999999,
+"tax_before_rebate": 289999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11599,
+"total": 301598
+},
+"old": {
+"net_salary_entered": 2074999,
+"taxable_income": 2024999,
+"tax_before_rebate": 419999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16799,
+"total": 436798
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2074999,
+"taxable_income": 1999999,
+"tax_before_rebate": 199999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7999,
+"total": 207998
+},
+"old": {
+"net_salary_entered": 2074999,
+"taxable_income": 2024999,
+"tax_before_rebate": 419999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16799,
+"total": 436798
+}
+}
+},
+"new-threshold-20L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2075000,
+"taxable_income": 2000000,
+"tax_before_rebate": 290000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11600,
+"total": 301600
+},
+"old": {
+"net_salary_entered": 2075000,
+"taxable_income": 2025000,
+"tax_before_rebate": 420000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16800,
+"total": 436800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2075000,
+"taxable_income": 2000000,
+"tax_before_rebate": 200000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8000,
+"total": 208000
+},
+"old": {
+"net_salary_entered": 2075000,
+"taxable_income": 2025000,
+"tax_before_rebate": 420000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16800,
+"total": 436800
+}
+}
+},
+"new-threshold-20L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2075001,
+"taxable_income": 2000001,
+"tax_before_rebate": 290000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11600,
+"total": 301600
+},
+"old": {
+"net_salary_entered": 2075001,
+"taxable_income": 2025001,
+"tax_before_rebate": 420000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16800,
+"total": 436800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2075001,
+"taxable_income": 2000001,
+"tax_before_rebate": 200000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8000,
+"total": 208000
+},
+"old": {
+"net_salary_entered": 2075001,
+"taxable_income": 2025001,
+"tax_before_rebate": 420000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16800,
+"total": 436800
+}
+}
+},
+"new-threshold-24L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2474999,
+"taxable_income": 2399999,
+"tax_before_rebate": 409999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16399,
+"total": 426398
+},
+"old": {
+"net_salary_entered": 2474999,
+"taxable_income": 2424999,
+"tax_before_rebate": 539999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 21599,
+"total": 561598
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2474999,
+"taxable_income": 2399999,
+"tax_before_rebate": 299999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11999,
+"total": 311998
+},
+"old": {
+"net_salary_entered": 2474999,
+"taxable_income": 2424999,
+"tax_before_rebate": 539999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 21599,
+"total": 561598
+}
+}
+},
+"new-threshold-24L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2475000,
+"taxable_income": 2400000,
+"tax_before_rebate": 410000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16400,
+"total": 426400
+},
+"old": {
+"net_salary_entered": 2475000,
+"taxable_income": 2425000,
+"tax_before_rebate": 540000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 21600,
+"total": 561600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2475000,
+"taxable_income": 2400000,
+"tax_before_rebate": 300000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12000,
+"total": 312000
+},
+"old": {
+"net_salary_entered": 2475000,
+"taxable_income": 2425000,
+"tax_before_rebate": 540000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 21600,
+"total": 561600
+}
+}
+},
+"new-threshold-24L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2475001,
+"taxable_income": 2400001,
+"tax_before_rebate": 410000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16400,
+"total": 426400
+},
+"old": {
+"net_salary_entered": 2475001,
+"taxable_income": 2425001,
+"tax_before_rebate": 540000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 21600,
+"total": 561600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2475001,
+"taxable_income": 2400001,
+"tax_before_rebate": 300000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12000,
+"total": 312000
+},
+"old": {
+"net_salary_entered": 2475001,
+"taxable_income": 2425001,
+"tax_before_rebate": 540000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 21600,
+"total": 561600
+}
+}
+},
+"new-threshold-50L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5074999,
+"taxable_income": 4999999,
+"tax_before_rebate": 1189999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47599,
+"total": 1237598
+},
+"old": {
+"net_salary_entered": 5074999,
+"taxable_income": 5024999,
+"tax_before_rebate": 1319999,
+"rebate": 0,
+"surcharge": 17500,
+"cess": 53499,
+"total": 1390998
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5074999,
+"taxable_income": 4999999,
+"tax_before_rebate": 1079999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 43199,
+"total": 1123198
+},
+"old": {
+"net_salary_entered": 5074999,
+"taxable_income": 5024999,
+"tax_before_rebate": 1319999,
+"rebate": 0,
+"surcharge": 17500,
+"cess": 53499,
+"total": 1390998
+}
+}
+},
+"new-threshold-50L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5075000,
+"taxable_income": 5000000,
+"tax_before_rebate": 1190000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47600,
+"total": 1237600
+},
+"old": {
+"net_salary_entered": 5075000,
+"taxable_income": 5025000,
+"tax_before_rebate": 1320000,
+"rebate": 0,
+"surcharge": 17500,
+"cess": 53500,
+"total": 1391000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5075000,
+"taxable_income": 5000000,
+"tax_before_rebate": 1080000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 43200,
+"total": 1123200
+},
+"old": {
+"net_salary_entered": 5075000,
+"taxable_income": 5025000,
+"tax_before_rebate": 1320000,
+"rebate": 0,
+"surcharge": 17500,
+"cess": 53500,
+"total": 1391000
+}
+}
+},
+"new-threshold-50L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5075001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1190000,
+"rebate": 0,
+"surcharge": 1,
+"cess": 47600,
+"total": 1237601
+},
+"old": {
+"net_salary_entered": 5075001,
+"taxable_income": 5025001,
+"tax_before_rebate": 1320000,
+"rebate": 0,
+"surcharge": 17501,
+"cess": 53500,
+"total": 1391001
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5075001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1080000,
+"rebate": 0,
+"surcharge": 1,
+"cess": 43200,
+"total": 1123201
+},
+"old": {
+"net_salary_entered": 5075001,
+"taxable_income": 5025001,
+"tax_before_rebate": 1320000,
+"rebate": 0,
+"surcharge": 17501,
+"cess": 53500,
+"total": 1391001
+}
+}
+},
+"new-threshold-100L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10074999,
+"taxable_income": 9999999,
+"tax_before_rebate": 2689999,
+"rebate": 0,
+"surcharge": 268999,
+"cess": 118359,
+"total": 3077357
+},
+"old": {
+"net_salary_entered": 10074999,
+"taxable_income": 10024999,
+"tax_before_rebate": 2819999,
+"rebate": 0,
+"surcharge": 298750,
+"cess": 124749,
+"total": 3243498
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10074999,
+"taxable_income": 9999999,
+"tax_before_rebate": 2579999,
+"rebate": 0,
+"surcharge": 257999,
+"cess": 113519,
+"total": 2951517
+},
+"old": {
+"net_salary_entered": 10074999,
+"taxable_income": 10024999,
+"tax_before_rebate": 2819999,
+"rebate": 0,
+"surcharge": 298750,
+"cess": 124749,
+"total": 3243498
+}
+}
+},
+"new-threshold-100L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10075000,
+"taxable_income": 10000000,
+"tax_before_rebate": 2690000,
+"rebate": 0,
+"surcharge": 269000,
+"cess": 118360,
+"total": 3077360
+},
+"old": {
+"net_salary_entered": 10075000,
+"taxable_income": 10025000,
+"tax_before_rebate": 2820000,
+"rebate": 0,
+"surcharge": 298750,
+"cess": 124750,
+"total": 3243500
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10075000,
+"taxable_income": 10000000,
+"tax_before_rebate": 2580000,
+"rebate": 0,
+"surcharge": 258000,
+"cess": 113520,
+"total": 2951520
+},
+"old": {
+"net_salary_entered": 10075000,
+"taxable_income": 10025000,
+"tax_before_rebate": 2820000,
+"rebate": 0,
+"surcharge": 298750,
+"cess": 124750,
+"total": 3243500
+}
+}
+},
+"new-threshold-100L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10075001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2690000,
+"rebate": 0,
+"surcharge": 269001,
+"cess": 118360,
+"total": 3077361
+},
+"old": {
+"net_salary_entered": 10075001,
+"taxable_income": 10025001,
+"tax_before_rebate": 2820000,
+"rebate": 0,
+"surcharge": 298751,
+"cess": 124750,
+"total": 3243501
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10075001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2580000,
+"rebate": 0,
+"surcharge": 258001,
+"cess": 113520,
+"total": 2951521
+},
+"old": {
+"net_salary_entered": 10075001,
+"taxable_income": 10025001,
+"tax_before_rebate": 2820000,
+"rebate": 0,
+"surcharge": 298751,
+"cess": 124750,
+"total": 3243501
+}
+}
+},
+"new-threshold-200L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20074999,
+"taxable_income": 19999999,
+"tax_before_rebate": 5689999,
+"rebate": 0,
+"surcharge": 853499,
+"cess": 261739,
+"total": 6805237
+},
+"old": {
+"net_salary_entered": 20074999,
+"taxable_income": 20024999,
+"tax_before_rebate": 5819999,
+"rebate": 0,
+"surcharge": 889375,
+"cess": 268374,
+"total": 6977748
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20074999,
+"taxable_income": 19999999,
+"tax_before_rebate": 5579999,
+"rebate": 0,
+"surcharge": 836999,
+"cess": 256679,
+"total": 6673677
+},
+"old": {
+"net_salary_entered": 20074999,
+"taxable_income": 20024999,
+"tax_before_rebate": 5819999,
+"rebate": 0,
+"surcharge": 889375,
+"cess": 268374,
+"total": 6977748
+}
+}
+},
+"new-threshold-200L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20075000,
+"taxable_income": 20000000,
+"tax_before_rebate": 5690000,
+"rebate": 0,
+"surcharge": 853500,
+"cess": 261740,
+"total": 6805240
+},
+"old": {
+"net_salary_entered": 20075000,
+"taxable_income": 20025000,
+"tax_before_rebate": 5820000,
+"rebate": 0,
+"surcharge": 889375,
+"cess": 268375,
+"total": 6977750
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20075000,
+"taxable_income": 20000000,
+"tax_before_rebate": 5580000,
+"rebate": 0,
+"surcharge": 837000,
+"cess": 256680,
+"total": 6673680
+},
+"old": {
+"net_salary_entered": 20075000,
+"taxable_income": 20025000,
+"tax_before_rebate": 5820000,
+"rebate": 0,
+"surcharge": 889375,
+"cess": 268375,
+"total": 6977750
+}
+}
+},
+"new-threshold-200L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20075001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5690000,
+"rebate": 0,
+"surcharge": 853501,
+"cess": 261740,
+"total": 6805241
+},
+"old": {
+"net_salary_entered": 20075001,
+"taxable_income": 20025001,
+"tax_before_rebate": 5820000,
+"rebate": 0,
+"surcharge": 889376,
+"cess": 268375,
+"total": 6977751
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20075001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5580000,
+"rebate": 0,
+"surcharge": 837001,
+"cess": 256680,
+"total": 6673681
+},
+"old": {
+"net_salary_entered": 20075001,
+"taxable_income": 20025001,
+"tax_before_rebate": 5820000,
+"rebate": 0,
+"surcharge": 889376,
+"cess": 268375,
+"total": 6977751
+}
+}
+},
+"new-threshold-500L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50074999,
+"taxable_income": 49999999,
+"tax_before_rebate": 14689999,
+"rebate": 0,
+"surcharge": 3672499,
+"cess": 734499,
+"total": 19096997.75
+},
+"old": {
+"net_salary_entered": 50074999,
+"taxable_income": 50024999,
+"tax_before_rebate": 14819999,
+"rebate": 0,
+"surcharge": 3720625,
+"cess": 741624,
+"total": 19282248
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50074999,
+"taxable_income": 49999999,
+"tax_before_rebate": 14579999,
+"rebate": 0,
+"surcharge": 3644999,
+"cess": 728999,
+"total": 18953997.75
+},
+"old": {
+"net_salary_entered": 50074999,
+"taxable_income": 50024999,
+"tax_before_rebate": 14819999,
+"rebate": 0,
+"surcharge": 3720625,
+"cess": 741624,
+"total": 19282248
+}
+}
+},
+"new-threshold-500L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50075000,
+"taxable_income": 50000000,
+"tax_before_rebate": 14690000,
+"rebate": 0,
+"surcharge": 3672500,
+"cess": 734500,
+"total": 19097000
+},
+"old": {
+"net_salary_entered": 50075000,
+"taxable_income": 50025000,
+"tax_before_rebate": 14820000,
+"rebate": 0,
+"surcharge": 3720625,
+"cess": 741625,
+"total": 19282250
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50075000,
+"taxable_income": 50000000,
+"tax_before_rebate": 14580000,
+"rebate": 0,
+"surcharge": 3645000,
+"cess": 729000,
+"total": 18954000
+},
+"old": {
+"net_salary_entered": 50075000,
+"taxable_income": 50025000,
+"tax_before_rebate": 14820000,
+"rebate": 0,
+"surcharge": 3720625,
+"cess": 741625,
+"total": 19282250
+}
+}
+},
+"new-threshold-500L+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50075001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14690000,
+"rebate": 0,
+"surcharge": 3672500,
+"cess": 734500,
+"total": 19097000
+},
+"old": {
+"net_salary_entered": 50075001,
+"taxable_income": 50025001,
+"tax_before_rebate": 14820000,
+"rebate": 0,
+"surcharge": 3720626,
+"cess": 741625,
+"total": 19282251
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50075001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14580000,
+"rebate": 0,
+"surcharge": 3645000,
+"cess": 729000,
+"total": 18954000
+},
+"old": {
+"net_salary_entered": 50075001,
+"taxable_income": 50025001,
+"tax_before_rebate": 14820000,
+"rebate": 0,
+"surcharge": 3720626,
+"cess": 741625,
+"total": 19282251
+}
+}
+},
+"new-rebate-relief-700100": {
+"2024-25": {
+"new": {
+"net_salary_entered": 775100,
+"taxable_income": 700100,
+"tax_before_rebate": 20010,
+"rebate": 19910,
+"surcharge": 0,
+"cess": 4,
+"total": 104
+},
+"old": {
+"net_salary_entered": 775100,
+"taxable_income": 725100,
+"tax_before_rebate": 57520,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2300,
+"total": 59820
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 775100,
+"taxable_income": 700100,
+"tax_before_rebate": 15005,
+"rebate": 15005,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 775100,
+"taxable_income": 725100,
+"tax_before_rebate": 57520,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2300,
+"total": 59820
+}
+}
+},
+"new-rebate-relief-715000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 790000,
+"taxable_income": 715000,
+"tax_before_rebate": 21500,
+"rebate": 6500,
+"surcharge": 0,
+"cess": 600,
+"total": 15600
+},
+"old": {
+"net_salary_entered": 790000,
+"taxable_income": 740000,
+"tax_before_rebate": 60500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2420,
+"total": 62920
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 790000,
+"taxable_income": 715000,
+"tax_before_rebate": 15750,
+"rebate": 15750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 790000,
+"taxable_income": 740000,
+"tax_before_rebate": 60500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2420,
+"total": 62920
+}
+}
+},
+"new-rebate-relief-722222": {
+"2024-25": {
+"new": {
+"net_salary_entered": 797222,
+"taxable_income": 722222,
+"tax_before_rebate": 22222,
+"rebate": 0,
+"surcharge": 0,
+"cess": 888,
+"total": 23110
+},
+"old": {
+"net_salary_entered": 797222,
+"taxable_income": 747222,
+"tax_before_rebate": 61944,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2477,
+"total": 64421
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 797222,
+"taxable_income": 722222,
+"tax_before_rebate": 16111,
+"rebate": 16111,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 797222,
+"taxable_income": 747222,
+"tax_before_rebate": 61944,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2477,
+"total": 64421
+}
+}
+},
+"new-rebate-relief-722223": {
+"2024-25": {
+"new": {
+"net_salary_entered": 797223,
+"taxable_income": 722223,
+"tax_before_rebate": 22222,
+"rebate": 0,
+"surcharge": 0,
+"cess": 888,
+"total": 23110
+},
+"old": {
+"net_salary_entered": 797223,
+"taxable_income": 747223,
+"tax_before_rebate": 61944,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2477,
+"total": 64421
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 797223,
+"taxable_income": 722223,
+"tax_before_rebate": 16111,
+"rebate": 16111,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 797223,
+"taxable_income": 747223,
+"tax_before_rebate": 61944,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2477,
+"total": 64421
+}
+}
+},
+"new-rebate-relief-725000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 800000,
+"taxable_income": 725000,
+"tax_before_rebate": 22500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 900,
+"total": 23400
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 800000,
+"taxable_income": 725000,
+"tax_before_rebate": 16250,
+"rebate": 16250,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+}
+},
+"new-rebate-relief-1200010": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1275010,
+"taxable_income": 1200010,
+"tax_before_rebate": 80002,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83202
+},
+"old": {
+"net_salary_entered": 1275010,
+"taxable_income": 1225010,
+"tax_before_rebate": 180003,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7200,
+"total": 187203
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1275010,
+"taxable_income": 1200010,
+"tax_before_rebate": 60001,
+"rebate": 59991,
+"surcharge": 0,
+"cess": 0,
+"total": 10
+},
+"old": {
+"net_salary_entered": 1275010,
+"taxable_income": 1225010,
+"tax_before_rebate": 180003,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7200,
+"total": 187203
+}
+}
+},
+"new-rebate-relief-1225000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1300000,
+"taxable_income": 1225000,
+"tax_before_rebate": 85000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3400,
+"total": 88400
+},
+"old": {
+"net_salary_entered": 1300000,
+"taxable_income": 1250000,
+"tax_before_rebate": 187500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7500,
+"total": 195000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1300000,
+"taxable_income": 1225000,
+"tax_before_rebate": 63750,
+"rebate": 38750,
+"surcharge": 0,
+"cess": 1000,
+"total": 26000
+},
+"old": {
+"net_salary_entered": 1300000,
+"taxable_income": 1250000,
+"tax_before_rebate": 187500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7500,
+"total": 195000
+}
+}
+},
+"new-rebate-relief-1270588": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1345588,
+"taxable_income": 1270588,
+"tax_before_rebate": 94117,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3764,
+"total": 97881
+},
+"old": {
+"net_salary_entered": 1345588,
+"taxable_income": 1295588,
+"tax_before_rebate": 201176,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8047,
+"total": 209223
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1345588,
+"taxable_income": 1270588,
+"tax_before_rebate": 70588,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2823,
+"total": 73411
+},
+"old": {
+"net_salary_entered": 1345588,
+"taxable_income": 1295588,
+"tax_before_rebate": 201176,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8047,
+"total": 209223
+}
+}
+},
+"new-rebate-relief-1270589": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1345589,
+"taxable_income": 1270589,
+"tax_before_rebate": 94117,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3764,
+"total": 97881
+},
+"old": {
+"net_salary_entered": 1345589,
+"taxable_income": 1295589,
+"tax_before_rebate": 201176,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8047,
+"total": 209223
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1345589,
+"taxable_income": 1270589,
+"tax_before_rebate": 70588,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2823,
+"total": 73411
+},
+"old": {
+"net_salary_entered": 1345589,
+"taxable_income": 1295589,
+"tax_before_rebate": 201176,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8047,
+"total": 209223
+}
+}
+},
+"new-rebate-relief-1280000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1355000,
+"taxable_income": 1280000,
+"tax_before_rebate": 96000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3840,
+"total": 99840
+},
+"old": {
+"net_salary_entered": 1355000,
+"taxable_income": 1305000,
+"tax_before_rebate": 204000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8160,
+"total": 212160
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1355000,
+"taxable_income": 1280000,
+"tax_before_rebate": 72000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2880,
+"total": 74880
+},
+"old": {
+"net_salary_entered": 1355000,
+"taxable_income": 1305000,
+"tax_before_rebate": 204000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8160,
+"total": 212160
+}
+}
+},
+"old-threshold-250000-1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 299999,
+"taxable_income": 224999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 299999,
+"taxable_income": 249999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 299999,
+"taxable_income": 224999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 299999,
+"taxable_income": 249999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-250000+0-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 250000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 250000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-250000+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300001,
+"taxable_income": 225001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300001,
+"taxable_income": 250001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300001,
+"taxable_income": 225001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300001,
+"taxable_income": 250001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000-1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 349999,
+"taxable_income": 274999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 349999,
+"taxable_income": 299999,
+"tax_before_rebate": 2499,
+"rebate": 2499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 349999,
+"taxable_income": 274999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 349999,
+"taxable_income": 299999,
+"tax_before_rebate": 2499,
+"rebate": 2499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000+0-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 350000,
+"taxable_income": 275000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350000,
+"taxable_income": 300000,
+"tax_before_rebate": 2500,
+"rebate": 2500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 350000,
+"taxable_income": 275000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350000,
+"taxable_income": 300000,
+"tax_before_rebate": 2500,
+"rebate": 2500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 350001,
+"taxable_income": 275001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350001,
+"taxable_income": 300001,
+"tax_before_rebate": 2500,
+"rebate": 2500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 350001,
+"taxable_income": 275001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350001,
+"taxable_income": 300001,
+"tax_before_rebate": 2500,
+"rebate": 2500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000-1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 549999,
+"taxable_income": 474999,
+"tax_before_rebate": 8749,
+"rebate": 8749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 549999,
+"taxable_income": 499999,
+"tax_before_rebate": 12499,
+"rebate": 12499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 549999,
+"taxable_income": 474999,
+"tax_before_rebate": 3749,
+"rebate": 3749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 549999,
+"taxable_income": 499999,
+"tax_before_rebate": 12499,
+"rebate": 12499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000+0-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 550000,
+"taxable_income": 475000,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 12500,
+"rebate": 12500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 550000,
+"taxable_income": 475000,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 12500,
+"rebate": 12500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 550001,
+"taxable_income": 475001,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550001,
+"taxable_income": 500001,
+"tax_before_rebate": 12500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 500,
+"total": 13000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 550001,
+"taxable_income": 475001,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550001,
+"taxable_income": 500001,
+"tax_before_rebate": 12500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 500,
+"total": 13000
+}
+}
+},
+"old-threshold-1000000-1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1049999,
+"taxable_income": 974999,
+"tax_before_rebate": 47499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1899,
+"total": 49398
+},
+"old": {
+"net_salary_entered": 1049999,
+"taxable_income": 999999,
+"tax_before_rebate": 112499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4499,
+"total": 116998
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1049999,
+"taxable_income": 974999,
+"tax_before_rebate": 37499,
+"rebate": 37499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1049999,
+"taxable_income": 999999,
+"tax_before_rebate": 112499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4499,
+"total": 116998
+}
+}
+},
+"old-threshold-1000000+0-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1050000,
+"taxable_income": 975000,
+"tax_before_rebate": 47500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1900,
+"total": 49400
+},
+"old": {
+"net_salary_entered": 1050000,
+"taxable_income": 1000000,
+"tax_before_rebate": 112500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4500,
+"total": 117000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1050000,
+"taxable_income": 975000,
+"tax_before_rebate": 37500,
+"rebate": 37500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1050000,
+"taxable_income": 1000000,
+"tax_before_rebate": 112500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4500,
+"total": 117000
+}
+}
+},
+"old-threshold-1000000+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1050001,
+"taxable_income": 975001,
+"tax_before_rebate": 47500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1900,
+"total": 49400
+},
+"old": {
+"net_salary_entered": 1050001,
+"taxable_income": 1000001,
+"tax_before_rebate": 112500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4500,
+"total": 117000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1050001,
+"taxable_income": 975001,
+"tax_before_rebate": 37500,
+"rebate": 37500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1050001,
+"taxable_income": 1000001,
+"tax_before_rebate": 112500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4500,
+"total": 117000
+}
+}
+},
+"old-surcharge-50L+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5050001,
+"taxable_income": 4975001,
+"tax_before_rebate": 1182500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47300,
+"total": 1229800
+},
+"old": {
+"net_salary_entered": 5050001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1312500,
+"rebate": 0,
+"surcharge": 1,
+"cess": 52500,
+"total": 1365001
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5050001,
+"taxable_income": 4975001,
+"tax_before_rebate": 1072500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 42900,
+"total": 1115400
+},
+"old": {
+"net_salary_entered": 5050001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1312500,
+"rebate": 0,
+"surcharge": 1,
+"cess": 52500,
+"total": 1365001
+}
+}
+},
+"old-surcharge-100L+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10050001,
+"taxable_income": 9975001,
+"tax_before_rebate": 2682500,
+"rebate": 0,
+"surcharge": 268250,
+"cess": 118030,
+"total": 3068780
+},
+"old": {
+"net_salary_entered": 10050001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2812500,
+"rebate": 0,
+"surcharge": 281251,
+"cess": 123750,
+"total": 3217501
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10050001,
+"taxable_income": 9975001,
+"tax_before_rebate": 2572500,
+"rebate": 0,
+"surcharge": 257250,
+"cess": 113190,
+"total": 2942940
+},
+"old": {
+"net_salary_entered": 10050001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2812500,
+"rebate": 0,
+"surcharge": 281251,
+"cess": 123750,
+"total": 3217501
+}
+}
+},
+"old-surcharge-200L+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20050001,
+"taxable_income": 19975001,
+"tax_before_rebate": 5682500,
+"rebate": 0,
+"surcharge": 852375,
+"cess": 261395,
+"total": 6796270
+},
+"old": {
+"net_salary_entered": 20050001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5812500,
+"rebate": 0,
+"surcharge": 871876,
+"cess": 267375,
+"total": 6951751
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20050001,
+"taxable_income": 19975001,
+"tax_before_rebate": 5572500,
+"rebate": 0,
+"surcharge": 835875,
+"cess": 256335,
+"total": 6664710
+},
+"old": {
+"net_salary_entered": 20050001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5812500,
+"rebate": 0,
+"surcharge": 871876,
+"cess": 267375,
+"total": 6951751
+}
+}
+},
+"old-surcharge-500L+1-age45": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50050001,
+"taxable_income": 49975001,
+"tax_before_rebate": 14682500,
+"rebate": 0,
+"surcharge": 3670625,
+"cess": 734125,
+"total": 19087250
+},
+"old": {
+"net_salary_entered": 50050001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14812500,
+"rebate": 0,
+"surcharge": 3703126,
+"cess": 740625,
+"total": 19256251
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50050001,
+"taxable_income": 49975001,
+"tax_before_rebate": 14572500,
+"rebate": 0,
+"surcharge": 3643125,
+"cess": 728625,
+"total": 18944250
+},
+"old": {
+"net_salary_entered": 50050001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14812500,
+"rebate": 0,
+"surcharge": 3703126,
+"cess": 740625,
+"total": 19256251
+}
+}
+},
+"old-threshold-250000-1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 299999,
+"taxable_income": 224999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 299999,
+"taxable_income": 249999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 299999,
+"taxable_income": 224999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 299999,
+"taxable_income": 249999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-250000+0-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 250000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 250000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-250000+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300001,
+"taxable_income": 225001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300001,
+"taxable_income": 250001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300001,
+"taxable_income": 225001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300001,
+"taxable_income": 250001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000-1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 349999,
+"taxable_income": 274999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 349999,
+"taxable_income": 299999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 349999,
+"taxable_income": 274999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 349999,
+"taxable_income": 299999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000+0-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 350000,
+"taxable_income": 275000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350000,
+"taxable_income": 300000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 350000,
+"taxable_income": 275000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350000,
+"taxable_income": 300000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 350001,
+"taxable_income": 275001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350001,
+"taxable_income": 300001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 350001,
+"taxable_income": 275001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350001,
+"taxable_income": 300001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000-1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 549999,
+"taxable_income": 474999,
+"tax_before_rebate": 8749,
+"rebate": 8749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 549999,
+"taxable_income": 499999,
+"tax_before_rebate": 9999,
+"rebate": 9999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 549999,
+"taxable_income": 474999,
+"tax_before_rebate": 3749,
+"rebate": 3749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 549999,
+"taxable_income": 499999,
+"tax_before_rebate": 9999,
+"rebate": 9999,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000+0-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 550000,
+"taxable_income": 475000,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 10000,
+"rebate": 10000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 550000,
+"taxable_income": 475000,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 10000,
+"rebate": 10000,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 550001,
+"taxable_income": 475001,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550001,
+"taxable_income": 500001,
+"tax_before_rebate": 10000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 400,
+"total": 10400
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 550001,
+"taxable_income": 475001,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550001,
+"taxable_income": 500001,
+"tax_before_rebate": 10000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 400,
+"total": 10400
+}
+}
+},
+"old-threshold-1000000-1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1049999,
+"taxable_income": 974999,
+"tax_before_rebate": 47499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1899,
+"total": 49398
+},
+"old": {
+"net_salary_entered": 1049999,
+"taxable_income": 999999,
+"tax_before_rebate": 109999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4399,
+"total": 114398
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1049999,
+"taxable_income": 974999,
+"tax_before_rebate": 37499,
+"rebate": 37499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1049999,
+"taxable_income": 999999,
+"tax_before_rebate": 109999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4399,
+"total": 114398
+}
+}
+},
+"old-threshold-1000000+0-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1050000,
+"taxable_income": 975000,
+"tax_before_rebate": 47500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1900,
+"total": 49400
+},
+"old": {
+"net_salary_entered": 1050000,
+"taxable_income": 1000000,
+"tax_before_rebate": 110000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4400,
+"total": 114400
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1050000,
+"taxable_income": 975000,
+"tax_before_rebate": 37500,
+"rebate": 37500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1050000,
+"taxable_income": 1000000,
+"tax_before_rebate": 110000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4400,
+"total": 114400
+}
+}
+},
+"old-threshold-1000000+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1050001,
+"taxable_income": 975001,
+"tax_before_rebate": 47500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1900,
+"total": 49400
+},
+"old": {
+"net_salary_entered": 1050001,
+"taxable_income": 1000001,
+"tax_before_rebate": 110000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4400,
+"total": 114400
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1050001,
+"taxable_income": 975001,
+"tax_before_rebate": 37500,
+"rebate": 37500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1050001,
+"taxable_income": 1000001,
+"tax_before_rebate": 110000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4400,
+"total": 114400
+}
+}
+},
+"old-surcharge-50L+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5050001,
+"taxable_income": 4975001,
+"tax_before_rebate": 1182500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47300,
+"total": 1229800
+},
+"old": {
+"net_salary_entered": 5050001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1310000,
+"rebate": 0,
+"surcharge": 1,
+"cess": 52400,
+"total": 1362401
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5050001,
+"taxable_income": 4975001,
+"tax_before_rebate": 1072500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 42900,
+"total": 1115400
+},
+"old": {
+"net_salary_entered": 5050001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1310000,
+"rebate": 0,
+"surcharge": 1,
+"cess": 52400,
+"total": 1362401
+}
+}
+},
+"old-surcharge-100L+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10050001,
+"taxable_income": 9975001,
+"tax_before_rebate": 2682500,
+"rebate": 0,
+"surcharge": 268250,
+"cess": 118030,
+"total": 3068780
+},
+"old": {
+"net_salary_entered": 10050001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2810000,
+"rebate": 0,
+"surcharge": 281001,
+"cess": 123640,
+"total": 3214641
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10050001,
+"taxable_income": 9975001,
+"tax_before_rebate": 2572500,
+"rebate": 0,
+"surcharge": 257250,
+"cess": 113190,
+"total": 2942940
+},
+"old": {
+"net_salary_entered": 10050001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2810000,
+"rebate": 0,
+"surcharge": 281001,
+"cess": 123640,
+"total": 3214641
+}
+}
+},
+"old-surcharge-200L+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20050001,
+"taxable_income": 19975001,
+"tax_before_rebate": 5682500,
+"rebate": 0,
+"surcharge": 852375,
+"cess": 261395,
+"total": 6796270
+},
+"old": {
+"net_salary_entered": 20050001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5810000,
+"rebate": 0,
+"surcharge": 871501,
+"cess": 267260,
+"total": 6948761
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20050001,
+"taxable_income": 19975001,
+"tax_before_rebate": 5572500,
+"rebate": 0,
+"surcharge": 835875,
+"cess": 256335,
+"total": 6664710
+},
+"old": {
+"net_salary_entered": 20050001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5810000,
+"rebate": 0,
+"surcharge": 871501,
+"cess": 267260,
+"total": 6948761
+}
+}
+},
+"old-surcharge-500L+1-age65": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50050001,
+"taxable_income": 49975001,
+"tax_before_rebate": 14682500,
+"rebate": 0,
+"surcharge": 3670625,
+"cess": 734125,
+"total": 19087250
+},
+"old": {
+"net_salary_entered": 50050001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14810000,
+"rebate": 0,
+"surcharge": 3702501,
+"cess": 740500,
+"total": 19253001
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50050001,
+"taxable_income": 49975001,
+"tax_before_rebate": 14572500,
+"rebate": 0,
+"surcharge": 3643125,
+"cess": 728625,
+"total": 18944250
+},
+"old": {
+"net_salary_entered": 50050001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14810000,
+"rebate": 0,
+"surcharge": 3702501,
+"cess": 740500,
+"total": 19253001
+}
+}
+},
+"old-threshold-250000-1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 299999,
+"taxable_income": 224999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 299999,
+"taxable_income": 249999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 299999,
+"taxable_income": 224999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 299999,
+"taxable_income": 249999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-250000+0-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 250000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 250000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-250000+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300001,
+"taxable_income": 225001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300001,
+"taxable_income": 250001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300001,
+"taxable_income": 225001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300001,
+"taxable_income": 250001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000-1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 349999,
+"taxable_income": 274999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 349999,
+"taxable_income": 299999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 349999,
+"taxable_income": 274999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 349999,
+"taxable_income": 299999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000+0-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 350000,
+"taxable_income": 275000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350000,
+"taxable_income": 300000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 350000,
+"taxable_income": 275000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350000,
+"taxable_income": 300000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-300000+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 350001,
+"taxable_income": 275001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350001,
+"taxable_income": 300001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 350001,
+"taxable_income": 275001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 350001,
+"taxable_income": 300001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000-1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 549999,
+"taxable_income": 474999,
+"tax_before_rebate": 8749,
+"rebate": 8749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 549999,
+"taxable_income": 499999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 549999,
+"taxable_income": 474999,
+"tax_before_rebate": 3749,
+"rebate": 3749,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 549999,
+"taxable_income": 499999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000+0-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 550000,
+"taxable_income": 475000,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 550000,
+"taxable_income": 475000,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-500000+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 550001,
+"taxable_income": 475001,
+"tax_before_rebate": 8750,
+"rebate": 8750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550001,
+"taxable_income": 500001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 550001,
+"taxable_income": 475001,
+"tax_before_rebate": 3750,
+"rebate": 3750,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550001,
+"taxable_income": 500001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-threshold-1000000-1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1049999,
+"taxable_income": 974999,
+"tax_before_rebate": 47499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1899,
+"total": 49398
+},
+"old": {
+"net_salary_entered": 1049999,
+"taxable_income": 999999,
+"tax_before_rebate": 99999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3999,
+"total": 103998
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1049999,
+"taxable_income": 974999,
+"tax_before_rebate": 37499,
+"rebate": 37499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1049999,
+"taxable_income": 999999,
+"tax_before_rebate": 99999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3999,
+"total": 103998
+}
+}
+},
+"old-threshold-1000000+0-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1050000,
+"taxable_income": 975000,
+"tax_before_rebate": 47500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1900,
+"total": 49400
+},
+"old": {
+"net_salary_entered": 1050000,
+"taxable_income": 1000000,
+"tax_before_rebate": 100000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4000,
+"total": 104000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1050000,
+"taxable_income": 975000,
+"tax_before_rebate": 37500,
+"rebate": 37500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1050000,
+"taxable_income": 1000000,
+"tax_before_rebate": 100000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4000,
+"total": 104000
+}
+}
+},
+"old-threshold-1000000+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1050001,
+"taxable_income": 975001,
+"tax_before_rebate": 47500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1900,
+"total": 49400
+},
+"old": {
+"net_salary_entered": 1050001,
+"taxable_income": 1000001,
+"tax_before_rebate": 100000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4000,
+"total": 104000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1050001,
+"taxable_income": 975001,
+"tax_before_rebate": 37500,
+"rebate": 37500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1050001,
+"taxable_income": 1000001,
+"tax_before_rebate": 100000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4000,
+"total": 104000
+}
+}
+},
+"old-surcharge-50L+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5050001,
+"taxable_income": 4975001,
+"tax_before_rebate": 1182500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47300,
+"total": 1229800
+},
+"old": {
+"net_salary_entered": 5050001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1300000,
+"rebate": 0,
+"surcharge": 1,
+"cess": 52000,
+"total": 1352001
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5050001,
+"taxable_income": 4975001,
+"tax_before_rebate": 1072500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 42900,
+"total": 1115400
+},
+"old": {
+"net_salary_entered": 5050001,
+"taxable_income": 5000001,
+"tax_before_rebate": 1300000,
+"rebate": 0,
+"surcharge": 1,
+"cess": 52000,
+"total": 1352001
+}
+}
+},
+"old-surcharge-100L+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10050001,
+"taxable_income": 9975001,
+"tax_before_rebate": 2682500,
+"rebate": 0,
+"surcharge": 268250,
+"cess": 118030,
+"total": 3068780
+},
+"old": {
+"net_salary_entered": 10050001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2800000,
+"rebate": 0,
+"surcharge": 280001,
+"cess": 123200,
+"total": 3203201
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10050001,
+"taxable_income": 9975001,
+"tax_before_rebate": 2572500,
+"rebate": 0,
+"surcharge": 257250,
+"cess": 113190,
+"total": 2942940
+},
+"old": {
+"net_salary_entered": 10050001,
+"taxable_income": 10000001,
+"tax_before_rebate": 2800000,
+"rebate": 0,
+"surcharge": 280001,
+"cess": 123200,
+"total": 3203201
+}
+}
+},
+"old-surcharge-200L+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20050001,
+"taxable_income": 19975001,
+"tax_before_rebate": 5682500,
+"rebate": 0,
+"surcharge": 852375,
+"cess": 261395,
+"total": 6796270
+},
+"old": {
+"net_salary_entered": 20050001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5800000,
+"rebate": 0,
+"surcharge": 870001,
+"cess": 266800,
+"total": 6936801
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20050001,
+"taxable_income": 19975001,
+"tax_before_rebate": 5572500,
+"rebate": 0,
+"surcharge": 835875,
+"cess": 256335,
+"total": 6664710
+},
+"old": {
+"net_salary_entered": 20050001,
+"taxable_income": 20000001,
+"tax_before_rebate": 5800000,
+"rebate": 0,
+"surcharge": 870001,
+"cess": 266800,
+"total": 6936801
+}
+}
+},
+"old-surcharge-500L+1-age82": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50050001,
+"taxable_income": 49975001,
+"tax_before_rebate": 14682500,
+"rebate": 0,
+"surcharge": 3670625,
+"cess": 734125,
+"total": 19087250
+},
+"old": {
+"net_salary_entered": 50050001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14800000,
+"rebate": 0,
+"surcharge": 3700001,
+"cess": 740000,
+"total": 19240001
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50050001,
+"taxable_income": 49975001,
+"tax_before_rebate": 14572500,
+"rebate": 0,
+"surcharge": 3643125,
+"cess": 728625,
+"total": 18944250
+},
+"old": {
+"net_salary_entered": 50050001,
+"taxable_income": 50000001,
+"tax_before_rebate": 14800000,
+"rebate": 0,
+"surcharge": 3700001,
+"cess": 740000,
+"total": 19240001
+}
+}
+},
+"old-surcharge-50L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5049999,
+"taxable_income": 4974999,
+"tax_before_rebate": 1182499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47299,
+"total": 1229798
+},
+"old": {
+"net_salary_entered": 5049999,
+"taxable_income": 4999999,
+"tax_before_rebate": 1312499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 52499,
+"total": 1364998
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5049999,
+"taxable_income": 4974999,
+"tax_before_rebate": 1072499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 42899,
+"total": 1115398
+},
+"old": {
+"net_salary_entered": 5049999,
+"taxable_income": 4999999,
+"tax_before_rebate": 1312499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 52499,
+"total": 1364998
+}
+}
+},
+"old-surcharge-50L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5050000,
+"taxable_income": 4975000,
+"tax_before_rebate": 1182500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 47300,
+"total": 1229800
+},
+"old": {
+"net_salary_entered": 5050000,
+"taxable_income": 5000000,
+"tax_before_rebate": 1312500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 52500,
+"total": 1365000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5050000,
+"taxable_income": 4975000,
+"tax_before_rebate": 1072500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 42900,
+"total": 1115400
+},
+"old": {
+"net_salary_entered": 5050000,
+"taxable_income": 5000000,
+"tax_before_rebate": 1312500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 52500,
+"total": 1365000
+}
+}
+},
+"old-surcharge-100L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10049999,
+"taxable_income": 9974999,
+"tax_before_rebate": 2682499,
+"rebate": 0,
+"surcharge": 268249,
+"cess": 118029,
+"total": 3068777
+},
+"old": {
+"net_salary_entered": 10049999,
+"taxable_income": 9999999,
+"tax_before_rebate": 2812499,
+"rebate": 0,
+"surcharge": 281249,
+"cess": 123749,
+"total": 3217497
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10049999,
+"taxable_income": 9974999,
+"tax_before_rebate": 2572499,
+"rebate": 0,
+"surcharge": 257249,
+"cess": 113189,
+"total": 2942937
+},
+"old": {
+"net_salary_entered": 10049999,
+"taxable_income": 9999999,
+"tax_before_rebate": 2812499,
+"rebate": 0,
+"surcharge": 281249,
+"cess": 123749,
+"total": 3217497
+}
+}
+},
+"old-surcharge-100L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10050000,
+"taxable_income": 9975000,
+"tax_before_rebate": 2682500,
+"rebate": 0,
+"surcharge": 268250,
+"cess": 118030,
+"total": 3068780
+},
+"old": {
+"net_salary_entered": 10050000,
+"taxable_income": 10000000,
+"tax_before_rebate": 2812500,
+"rebate": 0,
+"surcharge": 281250,
+"cess": 123750,
+"total": 3217500
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10050000,
+"taxable_income": 9975000,
+"tax_before_rebate": 2572500,
+"rebate": 0,
+"surcharge": 257250,
+"cess": 113190,
+"total": 2942940
+},
+"old": {
+"net_salary_entered": 10050000,
+"taxable_income": 10000000,
+"tax_before_rebate": 2812500,
+"rebate": 0,
+"surcharge": 281250,
+"cess": 123750,
+"total": 3217500
+}
+}
+},
+"old-surcharge-200L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20049999,
+"taxable_income": 19974999,
+"tax_before_rebate": 5682499,
+"rebate": 0,
+"surcharge": 852374,
+"cess": 261394,
+"total": 6796267
+},
+"old": {
+"net_salary_entered": 20049999,
+"taxable_income": 19999999,
+"tax_before_rebate": 5812499,
+"rebate": 0,
+"surcharge": 871874,
+"cess": 267374,
+"total": 6951747
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20049999,
+"taxable_income": 19974999,
+"tax_before_rebate": 5572499,
+"rebate": 0,
+"surcharge": 835874,
+"cess": 256334,
+"total": 6664707
+},
+"old": {
+"net_salary_entered": 20049999,
+"taxable_income": 19999999,
+"tax_before_rebate": 5812499,
+"rebate": 0,
+"surcharge": 871874,
+"cess": 267374,
+"total": 6951747
+}
+}
+},
+"old-surcharge-200L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20050000,
+"taxable_income": 19975000,
+"tax_before_rebate": 5682500,
+"rebate": 0,
+"surcharge": 852375,
+"cess": 261395,
+"total": 6796270
+},
+"old": {
+"net_salary_entered": 20050000,
+"taxable_income": 20000000,
+"tax_before_rebate": 5812500,
+"rebate": 0,
+"surcharge": 871875,
+"cess": 267375,
+"total": 6951750
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20050000,
+"taxable_income": 19975000,
+"tax_before_rebate": 5572500,
+"rebate": 0,
+"surcharge": 835875,
+"cess": 256335,
+"total": 6664710
+},
+"old": {
+"net_salary_entered": 20050000,
+"taxable_income": 20000000,
+"tax_before_rebate": 5812500,
+"rebate": 0,
+"surcharge": 871875,
+"cess": 267375,
+"total": 6951750
+}
+}
+},
+"old-surcharge-500L-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50049999,
+"taxable_income": 49974999,
+"tax_before_rebate": 14682499,
+"rebate": 0,
+"surcharge": 3670624,
+"cess": 734124,
+"total": 19087247.75
+},
+"old": {
+"net_salary_entered": 50049999,
+"taxable_income": 49999999,
+"tax_before_rebate": 14812499,
+"rebate": 0,
+"surcharge": 3703124,
+"cess": 740624,
+"total": 19256247.75
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50049999,
+"taxable_income": 49974999,
+"tax_before_rebate": 14572499,
+"rebate": 0,
+"surcharge": 3643124,
+"cess": 728624,
+"total": 18944247.75
+},
+"old": {
+"net_salary_entered": 50049999,
+"taxable_income": 49999999,
+"tax_before_rebate": 14812499,
+"rebate": 0,
+"surcharge": 3703124,
+"cess": 740624,
+"total": 19256247.75
+}
+}
+},
+"old-surcharge-500L+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50050000,
+"taxable_income": 49975000,
+"tax_before_rebate": 14682500,
+"rebate": 0,
+"surcharge": 3670625,
+"cess": 734125,
+"total": 19087250
+},
+"old": {
+"net_salary_entered": 50050000,
+"taxable_income": 50000000,
+"tax_before_rebate": 14812500,
+"rebate": 0,
+"surcharge": 3703125,
+"cess": 740625,
+"total": 19256250
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50050000,
+"taxable_income": 49975000,
+"tax_before_rebate": 14572500,
+"rebate": 0,
+"surcharge": 3643125,
+"cess": 728625,
+"total": 18944250
+},
+"old": {
+"net_salary_entered": 50050000,
+"taxable_income": 50000000,
+"tax_before_rebate": 14812500,
+"rebate": 0,
+"surcharge": 3703125,
+"cess": 740625,
+"total": 19256250
+}
+}
+},
+"surcharge-relief-5050000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5100000,
+"taxable_income": 5025000,
+"tax_before_rebate": 1197500,
+"rebate": 0,
+"surcharge": 17500,
+"cess": 48600,
+"total": 1263600
+},
+"old": {
+"net_salary_entered": 5100000,
+"taxable_income": 5050000,
+"tax_before_rebate": 1327500,
+"rebate": 0,
+"surcharge": 35000,
+"cess": 54500,
+"total": 1417000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5100000,
+"taxable_income": 5025000,
+"tax_before_rebate": 1087500,
+"rebate": 0,
+"surcharge": 17500,
+"cess": 44200,
+"total": 1149200
+},
+"old": {
+"net_salary_entered": 5100000,
+"taxable_income": 5050000,
+"tax_before_rebate": 1327500,
+"rebate": 0,
+"surcharge": 35000,
+"cess": 54500,
+"total": 1417000
+}
+}
+},
+"surcharge-relief-5195000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5245000,
+"taxable_income": 5170000,
+"tax_before_rebate": 1241000,
+"rebate": 0,
+"surcharge": 119000,
+"cess": 54400,
+"total": 1414400
+},
+"old": {
+"net_salary_entered": 5245000,
+"taxable_income": 5195000,
+"tax_before_rebate": 1371000,
+"rebate": 0,
+"surcharge": 136500,
+"cess": 60300,
+"total": 1567800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5245000,
+"taxable_income": 5170000,
+"tax_before_rebate": 1131000,
+"rebate": 0,
+"surcharge": 113100,
+"cess": 49764,
+"total": 1293864
+},
+"old": {
+"net_salary_entered": 5245000,
+"taxable_income": 5195000,
+"tax_before_rebate": 1371000,
+"rebate": 0,
+"surcharge": 136500,
+"cess": 60300,
+"total": 1567800
+}
+}
+},
+"surcharge-relief-5200000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 5250000,
+"taxable_income": 5175000,
+"tax_before_rebate": 1242500,
+"rebate": 0,
+"surcharge": 122500,
+"cess": 54600,
+"total": 1419600
+},
+"old": {
+"net_salary_entered": 5250000,
+"taxable_income": 5200000,
+"tax_before_rebate": 1372500,
+"rebate": 0,
+"surcharge": 137250,
+"cess": 60390,
+"total": 1570140
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 5250000,
+"taxable_income": 5175000,
+"tax_before_rebate": 1132500,
+"rebate": 0,
+"surcharge": 113250,
+"cess": 49830,
+"total": 1295580
+},
+"old": {
+"net_salary_entered": 5250000,
+"taxable_income": 5200000,
+"tax_before_rebate": 1372500,
+"rebate": 0,
+"surcharge": 137250,
+"cess": 60390,
+"total": 1570140
+}
+}
+},
+"surcharge-relief-10100000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10150000,
+"taxable_income": 10075000,
+"tax_before_rebate": 2712500,
+"rebate": 0,
+"surcharge": 321500,
+"cess": 121360,
+"total": 3155360
+},
+"old": {
+"net_salary_entered": 10150000,
+"taxable_income": 10100000,
+"tax_before_rebate": 2842500,
+"rebate": 0,
+"surcharge": 351250,
+"cess": 127750,
+"total": 3321500
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10150000,
+"taxable_income": 10075000,
+"tax_before_rebate": 2602500,
+"rebate": 0,
+"surcharge": 310500,
+"cess": 116520,
+"total": 3029520
+},
+"old": {
+"net_salary_entered": 10150000,
+"taxable_income": 10100000,
+"tax_before_rebate": 2842500,
+"rebate": 0,
+"surcharge": 351250,
+"cess": 127750,
+"total": 3321500
+}
+}
+},
+"surcharge-relief-10300000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 10350000,
+"taxable_income": 10275000,
+"tax_before_rebate": 2772500,
+"rebate": 0,
+"surcharge": 415875,
+"cess": 127535,
+"total": 3315910
+},
+"old": {
+"net_salary_entered": 10350000,
+"taxable_income": 10300000,
+"tax_before_rebate": 2902500,
+"rebate": 0,
+"surcharge": 435375,
+"cess": 133515,
+"total": 3471390
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 10350000,
+"taxable_income": 10275000,
+"tax_before_rebate": 2662500,
+"rebate": 0,
+"surcharge": 399375,
+"cess": 122475,
+"total": 3184350
+},
+"old": {
+"net_salary_entered": 10350000,
+"taxable_income": 10300000,
+"tax_before_rebate": 2902500,
+"rebate": 0,
+"surcharge": 435375,
+"cess": 133515,
+"total": 3471390
+}
+}
+},
+"surcharge-relief-20500000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 20550000,
+"taxable_income": 20475000,
+"tax_before_rebate": 5832500,
+"rebate": 0,
+"surcharge": 1186000,
+"cess": 280740,
+"total": 7299240
+},
+"old": {
+"net_salary_entered": 20550000,
+"taxable_income": 20500000,
+"tax_before_rebate": 5962500,
+"rebate": 0,
+"surcharge": 1221875,
+"cess": 287375,
+"total": 7471750
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 20550000,
+"taxable_income": 20475000,
+"tax_before_rebate": 5722500,
+"rebate": 0,
+"surcharge": 1169500,
+"cess": 275680,
+"total": 7167680
+},
+"old": {
+"net_salary_entered": 20550000,
+"taxable_income": 20500000,
+"tax_before_rebate": 5962500,
+"rebate": 0,
+"surcharge": 1221875,
+"cess": 287375,
+"total": 7471750
+}
+}
+},
+"surcharge-relief-21500000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 21550000,
+"taxable_income": 21475000,
+"tax_before_rebate": 6132500,
+"rebate": 0,
+"surcharge": 1533125,
+"cess": 306625,
+"total": 7972250
+},
+"old": {
+"net_salary_entered": 21550000,
+"taxable_income": 21500000,
+"tax_before_rebate": 6262500,
+"rebate": 0,
+"surcharge": 1565625,
+"cess": 313125,
+"total": 8141250
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 21550000,
+"taxable_income": 21475000,
+"tax_before_rebate": 6022500,
+"rebate": 0,
+"surcharge": 1505625,
+"cess": 301125,
+"total": 7829250
+},
+"old": {
+"net_salary_entered": 21550000,
+"taxable_income": 21500000,
+"tax_before_rebate": 6262500,
+"rebate": 0,
+"surcharge": 1565625,
+"cess": 313125,
+"total": 8141250
+}
+}
+},
+"surcharge-relief-50500000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50550000,
+"taxable_income": 50475000,
+"tax_before_rebate": 14832500,
+"rebate": 0,
+"surcharge": 3708125,
+"cess": 741625,
+"total": 19282250
+},
+"old": {
+"net_salary_entered": 50550000,
+"taxable_income": 50500000,
+"tax_before_rebate": 14962500,
+"rebate": 0,
+"surcharge": 4053125,
+"cess": 760625,
+"total": 19776250
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50550000,
+"taxable_income": 50475000,
+"tax_before_rebate": 14722500,
+"rebate": 0,
+"surcharge": 3680625,
+"cess": 736125,
+"total": 19139250
+},
+"old": {
+"net_salary_entered": 50550000,
+"taxable_income": 50500000,
+"tax_before_rebate": 14962500,
+"rebate": 0,
+"surcharge": 4053125,
+"cess": 760625,
+"total": 19776250
+}
+}
+},
+"surcharge-relief-54000000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 54050000,
+"taxable_income": 53975000,
+"tax_before_rebate": 15882500,
+"rebate": 0,
+"surcharge": 3970625,
+"cess": 794125,
+"total": 20647250
+},
+"old": {
+"net_salary_entered": 54050000,
+"taxable_income": 54000000,
+"tax_before_rebate": 16012500,
+"rebate": 0,
+"surcharge": 5924625,
+"cess": 877485,
+"total": 22814610
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 54050000,
+"taxable_income": 53975000,
+"tax_before_rebate": 15772500,
+"rebate": 0,
+"surcharge": 3943125,
+"cess": 788625,
+"total": 20504250
+},
+"old": {
+"net_salary_entered": 54050000,
+"taxable_income": 54000000,
+"tax_before_rebate": 16012500,
+"rebate": 0,
+"surcharge": 5924625,
+"cess": 877485,
+"total": 22814610
+}
+}
+},
+"surcharge-relief-60000000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 60050000,
+"taxable_income": 59975000,
+"tax_before_rebate": 17682500,
+"rebate": 0,
+"surcharge": 4420625,
+"cess": 884125,
+"total": 22987250
+},
+"old": {
+"net_salary_entered": 60050000,
+"taxable_income": 60000000,
+"tax_before_rebate": 17812500,
+"rebate": 0,
+"surcharge": 6590625,
+"cess": 976125,
+"total": 25379250
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 60050000,
+"taxable_income": 59975000,
+"tax_before_rebate": 17572500,
+"rebate": 0,
+"surcharge": 4393125,
+"cess": 878625,
+"total": 22844250
+},
+"old": {
+"net_salary_entered": 60050000,
+"taxable_income": 60000000,
+"tax_before_rebate": 17812500,
+"rebate": 0,
+"surcharge": 6590625,
+"cess": 976125,
+"total": 25379250
+}
+}
+},
+"age-18": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 82500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3300,
+"total": 85800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 82500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3300,
+"total": 85800
+}
+}
+},
+"age-59": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 82500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3300,
+"total": 85800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 82500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3300,
+"total": 85800
+}
+}
+},
+"age-60": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+}
+}
+},
+"age-61": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+}
+}
+},
+"age-79": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 80000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3200,
+"total": 83200
+}
+}
+},
+"age-80": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 70000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2800,
+"total": 72800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 70000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2800,
+"total": 72800
+}
+}
+},
+"age-81": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 70000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2800,
+"total": 72800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 70000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2800,
+"total": 72800
+}
+}
+},
+"tiny-0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 0,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 0,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 0,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 0,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 49999,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 49999,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 49999,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 49999,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 50000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 50000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50001,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 50001,
+"taxable_income": 1,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50001,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 50001,
+"taxable_income": 1,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-74999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 74999,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 74999,
+"taxable_income": 24999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 74999,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 74999,
+"taxable_income": 24999,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-75000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 75000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 75000,
+"taxable_income": 25000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 75000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 75000,
+"taxable_income": 25000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"tiny-75001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 75001,
+"taxable_income": 1,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 75001,
+"taxable_income": 25001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 75001,
+"taxable_income": 1,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 75001,
+"taxable_income": 25001,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"80C-149999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300001,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300001,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+}
+},
+"80C-150000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300000,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300000,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+}
+},
+"80C-150001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300000,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300000,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+}
+},
+"80C-400000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300000,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1300000,
+"tax_before_rebate": 202500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8100,
+"total": 210600
+}
+}
+},
+"80CCD1B-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80CCD1B-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80CCD1B-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80CCD1B-120000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-self-24999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-senior-24999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 237500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9500,
+"total": 247000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 237500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9500,
+"total": 247000
+}
+}
+},
+"80D-spouse-senior-24999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-24999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-senior-24999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425001,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-25000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-senior-25000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 237500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9500,
+"total": 247000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 237500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9500,
+"total": 247000
+}
+}
+},
+"80D-spouse-senior-25000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-25000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-senior-25000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-25001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-senior-25001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1424999,
+"tax_before_rebate": 237499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9499,
+"total": 246998
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1424999,
+"tax_before_rebate": 237499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9499,
+"total": 246998
+}
+}
+},
+"80D-spouse-senior-25001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1424999,
+"tax_before_rebate": 239999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9599,
+"total": 249598
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1424999,
+"tax_before_rebate": 239999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9599,
+"total": 249598
+}
+}
+},
+"80D-parents-25001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-senior-25001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1424999,
+"tax_before_rebate": 239999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9599,
+"total": 249598
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1424999,
+"tax_before_rebate": 239999,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9599,
+"total": 249598
+}
+}
+},
+"80D-self-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-senior-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 230000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9200,
+"total": 239200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 230000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9200,
+"total": 239200
+}
+}
+},
+"80D-spouse-senior-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-parents-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-senior-49999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400001,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-self-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-senior-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 230000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9200,
+"total": 239200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 230000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9200,
+"total": 239200
+}
+}
+},
+"80D-spouse-senior-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-parents-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-senior-50000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-self-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-self-senior-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 230000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9200,
+"total": 239200
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 230000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9200,
+"total": 239200
+}
+}
+},
+"80D-spouse-senior-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-parents-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 240000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9600,
+"total": 249600
+}
+}
+},
+"80D-parents-senior-50001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 125000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5000,
+"total": 130000
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1500000,
+"taxable_income": 1425000,
+"tax_before_rebate": 93750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3750,
+"total": 97500
+},
+"old": {
+"net_salary_entered": 1500000,
+"taxable_income": 1400000,
+"tax_before_rebate": 232500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9300,
+"total": 241800
+}
+}
+},
+"80D-max-both-senior": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2000000,
+"taxable_income": 1925000,
+"tax_before_rebate": 267500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10700,
+"total": 278200
+},
+"old": {
+"net_salary_entered": 2000000,
+"taxable_income": 1850000,
+"tax_before_rebate": 365000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 14600,
+"total": 379600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2000000,
+"taxable_income": 1925000,
+"tax_before_rebate": 185000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7400,
+"total": 192400
+},
+"old": {
+"net_salary_entered": 2000000,
+"taxable_income": 1850000,
+"tax_before_rebate": 365000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 14600,
+"total": 379600
+}
+}
+},
+"24b-199999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550001,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550001,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+}
+},
+"24b-200000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550000,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550000,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+}
+},
+"24b-200001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550000,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550000,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+}
+},
+"24b-500000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550000,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1550000,
+"tax_before_rebate": 277500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11100,
+"total": 288600
+}
+}
+},
+"24b-30k-29999": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720001,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720001,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+}
+},
+"24b-30k-30000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720000,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720000,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+}
+},
+"24b-30k-30001": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720000,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720000,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+}
+},
+"24b-30k-200000": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 207500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8300,
+"total": 215800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720000,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800000,
+"taxable_income": 1725000,
+"tax_before_rebate": 145000,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5800,
+"total": 150800
+},
+"old": {
+"net_salary_entered": 1800000,
+"taxable_income": 1720000,
+"tax_before_rebate": 328500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 13140,
+"total": 341640
+}
+}
+},
+"deductions-exceed-income": {
+"2024-25": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 300000,
+"taxable_income": 225000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 300000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"loss-exceeds-salary": {
+"2024-25": {
+"new": {
+"net_salary_entered": 180000,
+"taxable_income": 105000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 180000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 180000,
+"taxable_income": 105000,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 180000,
+"taxable_income": 0,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-rebate-via-80C-1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 699999,
+"taxable_income": 624999,
+"tax_before_rebate": 16249,
+"rebate": 16249,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 699999,
+"taxable_income": 499999,
+"tax_before_rebate": 12499,
+"rebate": 12499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 699999,
+"taxable_income": 624999,
+"tax_before_rebate": 11249,
+"rebate": 11249,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 699999,
+"taxable_income": 499999,
+"tax_before_rebate": 12499,
+"rebate": 12499,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-rebate-via-80C+0": {
+"2024-25": {
+"new": {
+"net_salary_entered": 700000,
+"taxable_income": 625000,
+"tax_before_rebate": 16250,
+"rebate": 16250,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 700000,
+"taxable_income": 500000,
+"tax_before_rebate": 12500,
+"rebate": 12500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 700000,
+"taxable_income": 625000,
+"tax_before_rebate": 11250,
+"rebate": 11250,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 700000,
+"taxable_income": 500000,
+"tax_before_rebate": 12500,
+"rebate": 12500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"old-rebate-via-80C+1": {
+"2024-25": {
+"new": {
+"net_salary_entered": 700001,
+"taxable_income": 625001,
+"tax_before_rebate": 16250,
+"rebate": 16250,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 700001,
+"taxable_income": 500001,
+"tax_before_rebate": 12500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 500,
+"total": 13000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 700001,
+"taxable_income": 625001,
+"tax_before_rebate": 11250,
+"rebate": 11250,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 700001,
+"taxable_income": 500001,
+"tax_before_rebate": 12500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 500,
+"total": 13000
+}
+}
+},
+"old-rebate-via-80C+500": {
+"2024-25": {
+"new": {
+"net_salary_entered": 700500,
+"taxable_income": 625500,
+"tax_before_rebate": 16275,
+"rebate": 16275,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 700500,
+"taxable_income": 500500,
+"tax_before_rebate": 12600,
+"rebate": 0,
+"surcharge": 0,
+"cess": 504,
+"total": 13104
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 700500,
+"taxable_income": 625500,
+"tax_before_rebate": 11275,
+"rebate": 11275,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 700500,
+"taxable_income": 500500,
+"tax_before_rebate": 12600,
+"rebate": 0,
+"surcharge": 0,
+"cess": 504,
+"total": 13104
+}
+}
+},
+"hra-600000-240000-180000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 920000,
+"taxable_income": 870000,
+"tax_before_rebate": 86500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3460,
+"total": 89960
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 920000,
+"taxable_income": 870000,
+"tax_before_rebate": 86500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3460,
+"total": 89960
+}
+},
+"official_hra_exemption": 120000
+},
+"hra-600000-240000-180000-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 920000,
+"taxable_income": 870000,
+"tax_before_rebate": 86500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3460,
+"total": 89960
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 920000,
+"taxable_income": 870000,
+"tax_before_rebate": 86500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3460,
+"total": 89960
+}
+},
+"official_hra_exemption": 120000
+},
+"hra-600000-100000-300000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"official_hra_exemption": 100000
+},
+"hra-600000-100000-300000-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 32500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1300,
+"total": 33800
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 900000,
+"taxable_income": 825000,
+"tax_before_rebate": 22500,
+"rebate": 22500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"official_hra_exemption": 100000
+},
+"hra-600000-400000-480000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1200000,
+"taxable_income": 1125000,
+"tax_before_rebate": 68750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2750,
+"total": 71500
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 82500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3300,
+"total": 85800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1200000,
+"taxable_income": 1125000,
+"tax_before_rebate": 52500,
+"rebate": 52500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 900000,
+"taxable_income": 850000,
+"tax_before_rebate": 82500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3300,
+"total": 85800
+}
+},
+"official_hra_exemption": 300000
+},
+"hra-600000-400000-480000-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1200000,
+"taxable_income": 1125000,
+"tax_before_rebate": 68750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2750,
+"total": 71500
+},
+"old": {
+"net_salary_entered": 960000,
+"taxable_income": 910000,
+"tax_before_rebate": 94500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3780,
+"total": 98280
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1200000,
+"taxable_income": 1125000,
+"tax_before_rebate": 52500,
+"rebate": 52500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 960000,
+"taxable_income": 910000,
+"tax_before_rebate": 94500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 3780,
+"total": 98280
+}
+},
+"official_hra_exemption": 240000
+},
+"hra-600000-240000-60000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 1040000,
+"taxable_income": 990000,
+"tax_before_rebate": 110500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4420,
+"total": 114920
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1040000,
+"taxable_income": 990000,
+"tax_before_rebate": 110500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4420,
+"total": 114920
+}
+},
+"official_hra_exemption": 0
+},
+"hra-600000-240000-60001-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 1039999,
+"taxable_income": 989999,
+"tax_before_rebate": 110499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4419,
+"total": 114918
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1039999,
+"taxable_income": 989999,
+"tax_before_rebate": 110499,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4419,
+"total": 114918
+}
+},
+"official_hra_exemption": 1
+},
+"hra-600000-240000-59999-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 1040000,
+"taxable_income": 990000,
+"tax_before_rebate": 110500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4420,
+"total": 114920
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1040000,
+"taxable_income": 990000,
+"tax_before_rebate": 110500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4420,
+"total": 114920
+}
+},
+"official_hra_exemption": 0
+},
+"hra-600000-240000-0-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 1040000,
+"taxable_income": 990000,
+"tax_before_rebate": 110500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4420,
+"total": 114920
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1040000,
+"taxable_income": 990000,
+"tax_before_rebate": 110500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4420,
+"total": 114920
+}
+}
+},
+"hra-600000-300000-360000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1100000,
+"taxable_income": 1025000,
+"tax_before_rebate": 53750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2150,
+"total": 55900
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1100000,
+"taxable_income": 1025000,
+"tax_before_rebate": 42500,
+"rebate": 42500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"official_hra_exemption": 300000
+},
+"hra-600000-240000-300000-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 46500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1860,
+"total": 48360
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1040000,
+"taxable_income": 965000,
+"tax_before_rebate": 36500,
+"rebate": 36500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 800000,
+"taxable_income": 750000,
+"tax_before_rebate": 62500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2500,
+"total": 65000
+}
+},
+"official_hra_exemption": 240000
+},
+"hra-1500000-750000-1200000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2450000,
+"taxable_income": 2375000,
+"tax_before_rebate": 402500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16100,
+"total": 418600
+},
+"old": {
+"net_salary_entered": 1700000,
+"taxable_income": 1650000,
+"tax_before_rebate": 307500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12300,
+"total": 319800
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2450000,
+"taxable_income": 2375000,
+"tax_before_rebate": 293750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11750,
+"total": 305500
+},
+"old": {
+"net_salary_entered": 1700000,
+"taxable_income": 1650000,
+"tax_before_rebate": 307500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12300,
+"total": 319800
+}
+},
+"official_hra_exemption": 750000
+},
+"hra-1500000-750000-1200000-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2450000,
+"taxable_income": 2375000,
+"tax_before_rebate": 402500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16100,
+"total": 418600
+},
+"old": {
+"net_salary_entered": 1850000,
+"taxable_income": 1800000,
+"tax_before_rebate": 352500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 14100,
+"total": 366600
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2450000,
+"taxable_income": 2375000,
+"tax_before_rebate": 293750,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11750,
+"total": 305500
+},
+"old": {
+"net_salary_entered": 1850000,
+"taxable_income": 1800000,
+"tax_before_rebate": 352500,
+"rebate": 0,
+"surcharge": 0,
+"cess": 14100,
+"total": 366600
+}
+},
+"official_hra_exemption": 600000
+},
+"hra-333335-150000-200000-metro": {
+"2024-25": {
+"new": {
+"net_salary_entered": 683335,
+"taxable_income": 608335,
+"tax_before_rebate": 15416,
+"rebate": 15416,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 533335,
+"taxable_income": 483335,
+"tax_before_rebate": 11666,
+"rebate": 11666,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 683335,
+"taxable_income": 608335,
+"tax_before_rebate": 10416,
+"rebate": 10416,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 533335,
+"taxable_income": 483335,
+"tax_before_rebate": 11666,
+"rebate": 11666,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"official_hra_exemption": 150000
+},
+"hra-333333-150000-200000-other": {
+"2024-25": {
+"new": {
+"net_salary_entered": 683333,
+"taxable_income": 608333,
+"tax_before_rebate": 15416,
+"rebate": 15416,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 12500,
+"rebate": 12500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 683333,
+"taxable_income": 608333,
+"tax_before_rebate": 10416,
+"rebate": 10416,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 550000,
+"taxable_income": 500000,
+"tax_before_rebate": 12500,
+"rebate": 12500,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"official_hra_exemption": 133333.2
+},
+"mix-00": {
+"2024-25": {
+"new": {
+"net_salary_entered": 3952117,
+"taxable_income": 3877117,
+"tax_before_rebate": 853135,
+"rebate": 0,
+"surcharge": 0,
+"cess": 34125,
+"total": 887260
+},
+"old": {
+"net_salary_entered": 3240737,
+"taxable_income": 3155984,
+"tax_before_rebate": 759295,
+"rebate": 0,
+"surcharge": 0,
+"cess": 30371,
+"total": 789666
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 3952117,
+"taxable_income": 3877117,
+"tax_before_rebate": 743135,
+"rebate": 0,
+"surcharge": 0,
+"cess": 29725,
+"total": 772860
+},
+"old": {
+"net_salary_entered": 3240737,
+"taxable_income": 3155984,
+"tax_before_rebate": 759295,
+"rebate": 0,
+"surcharge": 0,
+"cess": 30371,
+"total": 789666
+}
+},
+"official_hra_exemption": 711380
+},
+"mix-01": {
+"2024-25": {
+"new": {
+"net_salary_entered": 64471944,
+"taxable_income": 64396944,
+"tax_before_rebate": 19009083,
+"rebate": 0,
+"surcharge": 4752270,
+"cess": 950454,
+"total": 24711807.75
+},
+"old": {
+"net_salary_entered": 64471944,
+"taxable_income": 64160230,
+"tax_before_rebate": 19058069,
+"rebate": 0,
+"surcharge": 7051485,
+"cess": 1044382,
+"total": 27153936.53
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 64471944,
+"taxable_income": 64396944,
+"tax_before_rebate": 18899083,
+"rebate": 0,
+"surcharge": 4724770,
+"cess": 944954,
+"total": 24568807.75
+},
+"old": {
+"net_salary_entered": 64471944,
+"taxable_income": 64160230,
+"tax_before_rebate": 19058069,
+"rebate": 0,
+"surcharge": 7051485,
+"cess": 1044382,
+"total": 27153936.53
+}
+}
+},
+"mix-02": {
+"2024-25": {
+"new": {
+"net_salary_entered": 631231,
+"taxable_income": 556231,
+"tax_before_rebate": 12811,
+"rebate": 12811,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 504985,
+"taxable_income": 348659,
+"tax_before_rebate": 4932,
+"rebate": 4932,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 631231,
+"taxable_income": 556231,
+"tax_before_rebate": 7811,
+"rebate": 7811,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 504985,
+"taxable_income": 348659,
+"tax_before_rebate": 4932,
+"rebate": 4932,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"official_hra_exemption": 126246
+},
+"mix-03": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1671205,
+"taxable_income": 1596205,
+"tax_before_rebate": 168861,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6754,
+"total": 175615
+},
+"old": {
+"net_salary_entered": 1638311,
+"taxable_income": 1374619,
+"tax_before_rebate": 222385,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8895,
+"total": 231280
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1671205,
+"taxable_income": 1596205,
+"tax_before_rebate": 119430,
+"rebate": 0,
+"surcharge": 0,
+"cess": 4777,
+"total": 124207
+},
+"old": {
+"net_salary_entered": 1638311,
+"taxable_income": 1374619,
+"tax_before_rebate": 222385,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8895,
+"total": 231280
+}
+},
+"official_hra_exemption": 32893.8
+},
+"mix-04": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1779780,
+"taxable_income": 1704780,
+"tax_before_rebate": 201434,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8057,
+"total": 209491
+},
+"old": {
+"net_salary_entered": 1597548,
+"taxable_income": 1225056,
+"tax_before_rebate": 167516,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6700,
+"total": 174216
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1779780,
+"taxable_income": 1704780,
+"tax_before_rebate": 140956,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5638,
+"total": 146594
+},
+"old": {
+"net_salary_entered": 1597548,
+"taxable_income": 1225056,
+"tax_before_rebate": 167516,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6700,
+"total": 174216
+}
+},
+"official_hra_exemption": 182231.8
+},
+"mix-05": {
+"2024-25": {
+"new": {
+"net_salary_entered": 13917851,
+"taxable_income": 13842851,
+"tax_before_rebate": 3842855,
+"rebate": 0,
+"surcharge": 576428,
+"cess": 176771,
+"total": 4596054
+},
+"old": {
+"net_salary_entered": 13917851,
+"taxable_income": 13669964,
+"tax_before_rebate": 3900989,
+"rebate": 0,
+"surcharge": 585148,
+"cess": 179445,
+"total": 4665582
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 13917851,
+"taxable_income": 13842851,
+"tax_before_rebate": 3732855,
+"rebate": 0,
+"surcharge": 559928,
+"cess": 171711,
+"total": 4464494
+},
+"old": {
+"net_salary_entered": 13917851,
+"taxable_income": 13669964,
+"tax_before_rebate": 3900989,
+"rebate": 0,
+"surcharge": 585148,
+"cess": 179445,
+"total": 4665582
+}
+}
+},
+"mix-06": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2356162,
+"taxable_income": 2281162,
+"tax_before_rebate": 374348,
+"rebate": 0,
+"surcharge": 0,
+"cess": 14973,
+"total": 389321
+},
+"old": {
+"net_salary_entered": 2073423,
+"taxable_income": 1647423,
+"tax_before_rebate": 294226,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11769,
+"total": 305995
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2356162,
+"taxable_income": 2281162,
+"tax_before_rebate": 270290,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10811,
+"total": 281101
+},
+"old": {
+"net_salary_entered": 2073423,
+"taxable_income": 1647423,
+"tax_before_rebate": 294226,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11769,
+"total": 305995
+}
+},
+"official_hra_exemption": 282739
+},
+"mix-07": {
+"2024-25": {
+"new": {
+"net_salary_entered": 32394807,
+"taxable_income": 32319807,
+"tax_before_rebate": 9385942,
+"rebate": 0,
+"surcharge": 2346485,
+"cess": 469297,
+"total": 12201724.5
+},
+"old": {
+"net_salary_entered": 32394807,
+"taxable_income": 32200458,
+"tax_before_rebate": 9460137,
+"rebate": 0,
+"surcharge": 2365034,
+"cess": 473006,
+"total": 12298177.25
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 32394807,
+"taxable_income": 32319807,
+"tax_before_rebate": 9275942,
+"rebate": 0,
+"surcharge": 2318985,
+"cess": 463797,
+"total": 12058724.5
+},
+"old": {
+"net_salary_entered": 32394807,
+"taxable_income": 32200458,
+"tax_before_rebate": 9460137,
+"rebate": 0,
+"surcharge": 2365034,
+"cess": 473006,
+"total": 12298177.25
+}
+},
+"official_hra_exemption": 0
+},
+"mix-08": {
+"2024-25": {
+"new": {
+"net_salary_entered": 64253460,
+"taxable_income": 64178460,
+"tax_before_rebate": 18943538,
+"rebate": 0,
+"surcharge": 4735884,
+"cess": 947176,
+"total": 24626598.5
+},
+"old": {
+"net_salary_entered": 64253460,
+"taxable_income": 63919533,
+"tax_before_rebate": 18985859,
+"rebate": 0,
+"surcharge": 7024767,
+"cess": 1040425,
+"total": 27051051.83
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 64253460,
+"taxable_income": 64178460,
+"tax_before_rebate": 18833538,
+"rebate": 0,
+"surcharge": 4708384,
+"cess": 941676,
+"total": 24483598.5
+},
+"old": {
+"net_salary_entered": 64253460,
+"taxable_income": 63919533,
+"tax_before_rebate": 18985859,
+"rebate": 0,
+"surcharge": 7024767,
+"cess": 1040425,
+"total": 27051051.83
+}
+},
+"official_hra_exemption": 0
+},
+"mix-09": {
+"2024-25": {
+"new": {
+"net_salary_entered": 19261103,
+"taxable_income": 19186103,
+"tax_before_rebate": 5445830,
+"rebate": 0,
+"surcharge": 816874,
+"cess": 250508,
+"total": 6513212
+},
+"old": {
+"net_salary_entered": 19261103,
+"taxable_income": 19012202,
+"tax_before_rebate": 5516160,
+"rebate": 0,
+"surcharge": 827424,
+"cess": 253743,
+"total": 6597327
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 19261103,
+"taxable_income": 19186103,
+"tax_before_rebate": 5335830,
+"rebate": 0,
+"surcharge": 800374,
+"cess": 245448,
+"total": 6381652
+},
+"old": {
+"net_salary_entered": 19261103,
+"taxable_income": 19012202,
+"tax_before_rebate": 5516160,
+"rebate": 0,
+"surcharge": 827424,
+"cess": 253743,
+"total": 6597327
+}
+}
+},
+"mix-10": {
+"2024-25": {
+"new": {
+"net_salary_entered": 46838157,
+"taxable_income": 46763157,
+"tax_before_rebate": 13718947,
+"rebate": 0,
+"surcharge": 3429736,
+"cess": 685947,
+"total": 17834630.75
+},
+"old": {
+"net_salary_entered": 46838157,
+"taxable_income": 46570190,
+"tax_before_rebate": 13783557,
+"rebate": 0,
+"surcharge": 3445889,
+"cess": 689177,
+"total": 17918623.25
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 46838157,
+"taxable_income": 46763157,
+"tax_before_rebate": 13608947,
+"rebate": 0,
+"surcharge": 3402236,
+"cess": 680447,
+"total": 17691630.75
+},
+"old": {
+"net_salary_entered": 46838157,
+"taxable_income": 46570190,
+"tax_before_rebate": 13783557,
+"rebate": 0,
+"surcharge": 3445889,
+"cess": 689177,
+"total": 17918623.25
+}
+},
+"official_hra_exemption": 0
+},
+"mix-11": {
+"2024-25": {
+"new": {
+"net_salary_entered": 3664305,
+"taxable_income": 3589305,
+"tax_before_rebate": 766791,
+"rebate": 0,
+"surcharge": 0,
+"cess": 30671,
+"total": 797462
+},
+"old": {
+"net_salary_entered": 3664305,
+"taxable_income": 3547275,
+"tax_before_rebate": 876682,
+"rebate": 0,
+"surcharge": 0,
+"cess": 35067,
+"total": 911749
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 3664305,
+"taxable_income": 3589305,
+"tax_before_rebate": 656791,
+"rebate": 0,
+"surcharge": 0,
+"cess": 26271,
+"total": 683062
+},
+"old": {
+"net_salary_entered": 3664305,
+"taxable_income": 3547275,
+"tax_before_rebate": 876682,
+"rebate": 0,
+"surcharge": 0,
+"cess": 35067,
+"total": 911749
+}
+},
+"official_hra_exemption": 0
+},
+"mix-12": {
+"2024-25": {
+"new": {
+"net_salary_entered": 38276999,
+"taxable_income": 38201999,
+"tax_before_rebate": 11150599,
+"rebate": 0,
+"surcharge": 2787649,
+"cess": 557529,
+"total": 14495777.75
+},
+"old": {
+"net_salary_entered": 33109605,
+"taxable_income": 32950751,
+"tax_before_rebate": 9697725,
+"rebate": 0,
+"surcharge": 2424431,
+"cess": 484886,
+"total": 12607042.25
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 38276999,
+"taxable_income": 38201999,
+"tax_before_rebate": 11040599,
+"rebate": 0,
+"surcharge": 2760149,
+"cess": 552029,
+"total": 14352777.75
+},
+"old": {
+"net_salary_entered": 33109605,
+"taxable_income": 32950751,
+"tax_before_rebate": 9697725,
+"rebate": 0,
+"surcharge": 2424431,
+"cess": 484886,
+"total": 12607042.25
+}
+},
+"official_hra_exemption": 5167394
+},
+"mix-13": {
+"2024-25": {
+"new": {
+"net_salary_entered": 61924868,
+"taxable_income": 61849868,
+"tax_before_rebate": 18244960,
+"rebate": 0,
+"surcharge": 4561240,
+"cess": 912248,
+"total": 23718448
+},
+"old": {
+"net_salary_entered": 52016890,
+"taxable_income": 51773477,
+"tax_before_rebate": 15344543,
+"rebate": 0,
+"surcharge": 4944559,
+"cess": 811564,
+"total": 21100666
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 61924868,
+"taxable_income": 61849868,
+"tax_before_rebate": 18134960,
+"rebate": 0,
+"surcharge": 4533740,
+"cess": 906748,
+"total": 23575448
+},
+"old": {
+"net_salary_entered": 52016890,
+"taxable_income": 51773477,
+"tax_before_rebate": 15344543,
+"rebate": 0,
+"surcharge": 4944559,
+"cess": 811564,
+"total": 21100666
+}
+},
+"official_hra_exemption": 9907978
+},
+"mix-14": {
+"2024-25": {
+"new": {
+"net_salary_entered": 50342056,
+"taxable_income": 50267056,
+"tax_before_rebate": 14770116,
+"rebate": 0,
+"surcharge": 3692529,
+"cess": 738505,
+"total": 19201150
+},
+"old": {
+"net_salary_entered": 50342056,
+"taxable_income": 50123103,
+"tax_before_rebate": 14849430,
+"rebate": 0,
+"surcharge": 3789297,
+"cess": 745549,
+"total": 19384277
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 50342056,
+"taxable_income": 50267056,
+"tax_before_rebate": 14660116,
+"rebate": 0,
+"surcharge": 3665029,
+"cess": 733005,
+"total": 19058150
+},
+"old": {
+"net_salary_entered": 50342056,
+"taxable_income": 50123103,
+"tax_before_rebate": 14849430,
+"rebate": 0,
+"surcharge": 3789297,
+"cess": 745549,
+"total": 19384277
+}
+}
+},
+"mix-15": {
+"2024-25": {
+"new": {
+"net_salary_entered": 864434,
+"taxable_income": 789434,
+"tax_before_rebate": 28943,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1157,
+"total": 30100
+},
+"old": {
+"net_salary_entered": 864434,
+"taxable_income": 700594,
+"tax_before_rebate": 50118,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2004,
+"total": 52122
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 864434,
+"taxable_income": 789434,
+"tax_before_rebate": 19471,
+"rebate": 19471,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 864434,
+"taxable_income": 700594,
+"tax_before_rebate": 50118,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2004,
+"total": 52122
+}
+}
+},
+"mix-16": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2497883,
+"taxable_income": 2422883,
+"tax_before_rebate": 416864,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16674,
+"total": 433538
+},
+"old": {
+"net_salary_entered": 2058913,
+"taxable_income": 1687732,
+"tax_before_rebate": 318819,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12752,
+"total": 331571
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2497883,
+"taxable_income": 2422883,
+"tax_before_rebate": 306864,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12274,
+"total": 319138
+},
+"old": {
+"net_salary_entered": 2058913,
+"taxable_income": 1687732,
+"tax_before_rebate": 318819,
+"rebate": 0,
+"surcharge": 0,
+"cess": 12752,
+"total": 331571
+}
+},
+"official_hra_exemption": 438969.9
+},
+"mix-17": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1824190,
+"taxable_income": 1749190,
+"tax_before_rebate": 214757,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8590,
+"total": 223347
+},
+"old": {
+"net_salary_entered": 1621698,
+"taxable_income": 1244740,
+"tax_before_rebate": 183422,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7336,
+"total": 190758
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1824190,
+"taxable_income": 1749190,
+"tax_before_rebate": 149838,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5993,
+"total": 155831
+},
+"old": {
+"net_salary_entered": 1621698,
+"taxable_income": 1244740,
+"tax_before_rebate": 183422,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7336,
+"total": 190758
+}
+},
+"official_hra_exemption": 202491.5
+},
+"mix-18": {
+"2024-25": {
+"new": {
+"net_salary_entered": 27256429,
+"taxable_income": 27181429,
+"tax_before_rebate": 7844428,
+"rebate": 0,
+"surcharge": 1961107,
+"cess": 392221,
+"total": 10197756
+},
+"old": {
+"net_salary_entered": 27248929,
+"taxable_income": 27072636,
+"tax_before_rebate": 7934290,
+"rebate": 0,
+"surcharge": 1983572,
+"cess": 396714,
+"total": 10314576.5
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 27256429,
+"taxable_income": 27181429,
+"tax_before_rebate": 7734428,
+"rebate": 0,
+"surcharge": 1933607,
+"cess": 386721,
+"total": 10054756
+},
+"old": {
+"net_salary_entered": 27248929,
+"taxable_income": 27072636,
+"tax_before_rebate": 7934290,
+"rebate": 0,
+"surcharge": 1983572,
+"cess": 396714,
+"total": 10314576.5
+}
+},
+"official_hra_exemption": 7499.6
+},
+"mix-19": {
+"2024-25": {
+"new": {
+"net_salary_entered": 24386015,
+"taxable_income": 24311015,
+"tax_before_rebate": 6983304,
+"rebate": 0,
+"surcharge": 1745826,
+"cess": 349165,
+"total": 9078295
+},
+"old": {
+"net_salary_entered": 18980718,
+"taxable_income": 18706742,
+"tax_before_rebate": 5424522,
+"rebate": 0,
+"surcharge": 813678,
+"cess": 249528,
+"total": 6487728
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 24386015,
+"taxable_income": 24311015,
+"tax_before_rebate": 6873304,
+"rebate": 0,
+"surcharge": 1718326,
+"cess": 343665,
+"total": 8935295
+},
+"old": {
+"net_salary_entered": 18980718,
+"taxable_income": 18706742,
+"tax_before_rebate": 5424522,
+"rebate": 0,
+"surcharge": 813678,
+"cess": 249528,
+"total": 6487728
+}
+},
+"official_hra_exemption": 5405297.4
+},
+"mix-20": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1052453,
+"taxable_income": 977453,
+"tax_before_rebate": 47745,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1909,
+"total": 49654
+},
+"old": {
+"net_salary_entered": 1052453,
+"taxable_income": 601920,
+"tax_before_rebate": 32884,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1315,
+"total": 34199
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1052453,
+"taxable_income": 977453,
+"tax_before_rebate": 37745,
+"rebate": 37745,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 1052453,
+"taxable_income": 601920,
+"tax_before_rebate": 32884,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1315,
+"total": 34199
+}
+}
+},
+"mix-21": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1867605,
+"taxable_income": 1792605,
+"tax_before_rebate": 227781,
+"rebate": 0,
+"surcharge": 0,
+"cess": 9111,
+"total": 236892
+},
+"old": {
+"net_salary_entered": 1643493,
+"taxable_income": 1356467,
+"tax_before_rebate": 216940,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8677,
+"total": 225617
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1867605,
+"taxable_income": 1792605,
+"tax_before_rebate": 158521,
+"rebate": 0,
+"surcharge": 0,
+"cess": 6340,
+"total": 164861
+},
+"old": {
+"net_salary_entered": 1643493,
+"taxable_income": 1356467,
+"tax_before_rebate": 216940,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8677,
+"total": 225617
+}
+},
+"official_hra_exemption": 224112
+},
+"mix-22": {
+"2024-25": {
+"new": {
+"net_salary_entered": 36916620,
+"taxable_income": 36841620,
+"tax_before_rebate": 10742486,
+"rebate": 0,
+"surcharge": 2685621,
+"cess": 537124,
+"total": 13965231.5
+},
+"old": {
+"net_salary_entered": 31009961,
+"taxable_income": 30553048,
+"tax_before_rebate": 8975914,
+"rebate": 0,
+"surcharge": 2243978,
+"cess": 448795,
+"total": 11668687.5
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 36916620,
+"taxable_income": 36841620,
+"tax_before_rebate": 10632486,
+"rebate": 0,
+"surcharge": 2658121,
+"cess": 531624,
+"total": 13822231.5
+},
+"old": {
+"net_salary_entered": 31009961,
+"taxable_income": 30553048,
+"tax_before_rebate": 8975914,
+"rebate": 0,
+"surcharge": 2243978,
+"cess": 448795,
+"total": 11668687.5
+}
+},
+"official_hra_exemption": 5906659.2
+},
+"mix-23": {
+"2024-25": {
+"new": {
+"net_salary_entered": 711526,
+"taxable_income": 636526,
+"tax_before_rebate": 16826,
+"rebate": 16826,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 711526,
+"taxable_income": 400130,
+"tax_before_rebate": 5006,
+"rebate": 5006,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 711526,
+"taxable_income": 636526,
+"tax_before_rebate": 11826,
+"rebate": 11826,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 711526,
+"taxable_income": 400130,
+"tax_before_rebate": 5006,
+"rebate": 5006,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"mix-24": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2374302,
+"taxable_income": 2299302,
+"tax_before_rebate": 379790,
+"rebate": 0,
+"surcharge": 0,
+"cess": 15191,
+"total": 394981
+},
+"old": {
+"net_salary_entered": 2374302,
+"taxable_income": 2106790,
+"tax_before_rebate": 442037,
+"rebate": 0,
+"surcharge": 0,
+"cess": 17681,
+"total": 459718
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2374302,
+"taxable_income": 2299302,
+"tax_before_rebate": 274825,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10993,
+"total": 285818
+},
+"old": {
+"net_salary_entered": 2374302,
+"taxable_income": 2106790,
+"tax_before_rebate": 442037,
+"rebate": 0,
+"surcharge": 0,
+"cess": 17681,
+"total": 459718
+}
+}
+},
+"mix-25": {
+"2024-25": {
+"new": {
+"net_salary_entered": 21891100,
+"taxable_income": 21816100,
+"tax_before_rebate": 6234830,
+"rebate": 0,
+"surcharge": 1558707,
+"cess": 311741,
+"total": 8105278.5
+},
+"old": {
+"net_salary_entered": 21891100,
+"taxable_income": 21515191,
+"tax_before_rebate": 6267057,
+"rebate": 0,
+"surcharge": 1566764,
+"cess": 313352,
+"total": 8147173.25
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 21891100,
+"taxable_income": 21816100,
+"tax_before_rebate": 6124830,
+"rebate": 0,
+"surcharge": 1531207,
+"cess": 306241,
+"total": 7962278.5
+},
+"old": {
+"net_salary_entered": 21891100,
+"taxable_income": 21515191,
+"tax_before_rebate": 6267057,
+"rebate": 0,
+"surcharge": 1566764,
+"cess": 313352,
+"total": 8147173.25
+}
+},
+"official_hra_exemption": 0
+},
+"mix-26": {
+"2024-25": {
+"new": {
+"net_salary_entered": 63705976,
+"taxable_income": 63630976,
+"tax_before_rebate": 18779292,
+"rebate": 0,
+"surcharge": 4694823,
+"cess": 938964,
+"total": 24413079
+},
+"old": {
+"net_salary_entered": 50964781,
+"taxable_income": 50728157,
+"tax_before_rebate": 15028447,
+"rebate": 0,
+"surcharge": 4212209,
+"cess": 769626,
+"total": 20010283
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 63705976,
+"taxable_income": 63630976,
+"tax_before_rebate": 18669292,
+"rebate": 0,
+"surcharge": 4667323,
+"cess": 933464,
+"total": 24270079
+},
+"old": {
+"net_salary_entered": 50964781,
+"taxable_income": 50728157,
+"tax_before_rebate": 15028447,
+"rebate": 0,
+"surcharge": 4212209,
+"cess": 769626,
+"total": 20010283
+}
+},
+"official_hra_exemption": 12741195
+},
+"mix-27": {
+"2024-25": {
+"new": {
+"net_salary_entered": 768827,
+"taxable_income": 693827,
+"tax_before_rebate": 19691,
+"rebate": 19691,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 768827,
+"taxable_income": 425702,
+"tax_before_rebate": 8785,
+"rebate": 8785,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 768827,
+"taxable_income": 693827,
+"tax_before_rebate": 14691,
+"rebate": 14691,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 768827,
+"taxable_income": 425702,
+"tax_before_rebate": 8785,
+"rebate": 8785,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+}
+},
+"mix-28": {
+"2024-25": {
+"new": {
+"net_salary_entered": 60317893,
+"taxable_income": 60242893,
+"tax_before_rebate": 17762867,
+"rebate": 0,
+"surcharge": 4440716,
+"cess": 888143,
+"total": 23091726.75
+},
+"old": {
+"net_salary_entered": 48254315,
+"taxable_income": 47769636,
+"tax_before_rebate": 14143390,
+"rebate": 0,
+"surcharge": 3535847,
+"cess": 707169,
+"total": 18386406.5
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 60317893,
+"taxable_income": 60242893,
+"tax_before_rebate": 17652867,
+"rebate": 0,
+"surcharge": 4413216,
+"cess": 882643,
+"total": 22948726.75
+},
+"old": {
+"net_salary_entered": 48254315,
+"taxable_income": 47769636,
+"tax_before_rebate": 14143390,
+"rebate": 0,
+"surcharge": 3535847,
+"cess": 707169,
+"total": 18386406.5
+}
+},
+"official_hra_exemption": 12063578
+},
+"mix-29": {
+"2024-25": {
+"new": {
+"net_salary_entered": 26684481,
+"taxable_income": 26609481,
+"tax_before_rebate": 7672844,
+"rebate": 0,
+"surcharge": 1918211,
+"cess": 383642,
+"total": 9974697
+},
+"old": {
+"net_salary_entered": 24490479,
+"taxable_income": 23999251,
+"tax_before_rebate": 7012275,
+"rebate": 0,
+"surcharge": 1753068,
+"cess": 350613,
+"total": 9115956.75
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 26684481,
+"taxable_income": 26609481,
+"tax_before_rebate": 7562844,
+"rebate": 0,
+"surcharge": 1890711,
+"cess": 378142,
+"total": 9831697
+},
+"old": {
+"net_salary_entered": 24490479,
+"taxable_income": 23999251,
+"tax_before_rebate": 7012275,
+"rebate": 0,
+"surcharge": 1753068,
+"cess": 350613,
+"total": 9115956.75
+}
+},
+"official_hra_exemption": 2194002
+},
+"mix-30": {
+"2024-25": {
+"new": {
+"net_salary_entered": 2453312,
+"taxable_income": 2378312,
+"tax_before_rebate": 403493,
+"rebate": 0,
+"surcharge": 0,
+"cess": 16139,
+"total": 419632
+},
+"old": {
+"net_salary_entered": 2453312,
+"taxable_income": 2312057,
+"tax_before_rebate": 506117,
+"rebate": 0,
+"surcharge": 0,
+"cess": 20244,
+"total": 526361
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 2453312,
+"taxable_income": 2378312,
+"tax_before_rebate": 294578,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11783,
+"total": 306361
+},
+"old": {
+"net_salary_entered": 2453312,
+"taxable_income": 2312057,
+"tax_before_rebate": 506117,
+"rebate": 0,
+"surcharge": 0,
+"cess": 20244,
+"total": 526361
+}
+}
+},
+"mix-31": {
+"2024-25": {
+"new": {
+"net_salary_entered": 45714486,
+"taxable_income": 45639486,
+"tax_before_rebate": 13381845,
+"rebate": 0,
+"surcharge": 3345461,
+"cess": 669092,
+"total": 17396398.25
+},
+"old": {
+"net_salary_entered": 37485879,
+"taxable_income": 37102523,
+"tax_before_rebate": 10940756,
+"rebate": 0,
+"surcharge": 2735189,
+"cess": 547037,
+"total": 14222982
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 45714486,
+"taxable_income": 45639486,
+"tax_before_rebate": 13271845,
+"rebate": 0,
+"surcharge": 3317961,
+"cess": 663592,
+"total": 17253398.25
+},
+"old": {
+"net_salary_entered": 37485879,
+"taxable_income": 37102523,
+"tax_before_rebate": 10940756,
+"rebate": 0,
+"surcharge": 2735189,
+"cess": 547037,
+"total": 14222982
+}
+},
+"official_hra_exemption": 8228607.2
+},
+"mix-32": {
+"2024-25": {
+"new": {
+"net_salary_entered": 945332,
+"taxable_income": 870332,
+"tax_before_rebate": 37033,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1481,
+"total": 38514
+},
+"old": {
+"net_salary_entered": 945332,
+"taxable_income": 701613,
+"tax_before_rebate": 50322,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2012,
+"total": 52334
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 945332,
+"taxable_income": 870332,
+"tax_before_rebate": 27033,
+"rebate": 27033,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 945332,
+"taxable_income": 701613,
+"tax_before_rebate": 50322,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2012,
+"total": 52334
+}
+}
+},
+"mix-33": {
+"2024-25": {
+"new": {
+"net_salary_entered": 23129344,
+"taxable_income": 23054344,
+"tax_before_rebate": 6606303,
+"rebate": 0,
+"surcharge": 1651575,
+"cess": 330315,
+"total": 8588193.75
+},
+"old": {
+"net_salary_entered": 19428650,
+"taxable_income": 19098345,
+"tax_before_rebate": 5529503,
+"rebate": 0,
+"surcharge": 829425,
+"cess": 254357,
+"total": 6613285
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 23129344,
+"taxable_income": 23054344,
+"tax_before_rebate": 6496303,
+"rebate": 0,
+"surcharge": 1624075,
+"cess": 324815,
+"total": 8445193.75
+},
+"old": {
+"net_salary_entered": 19428650,
+"taxable_income": 19098345,
+"tax_before_rebate": 5529503,
+"rebate": 0,
+"surcharge": 829425,
+"cess": 254357,
+"total": 6613285
+}
+},
+"official_hra_exemption": 3700694
+},
+"mix-34": {
+"2024-25": {
+"new": {
+"net_salary_entered": 26676080,
+"taxable_income": 26601080,
+"tax_before_rebate": 7670324,
+"rebate": 0,
+"surcharge": 1917581,
+"cess": 383516,
+"total": 9971421
+},
+"old": {
+"net_salary_entered": 26676080,
+"taxable_income": 26405260,
+"tax_before_rebate": 7721578,
+"rebate": 0,
+"surcharge": 1930394,
+"cess": 386078,
+"total": 10038050.5
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 26676080,
+"taxable_income": 26601080,
+"tax_before_rebate": 7560324,
+"rebate": 0,
+"surcharge": 1890081,
+"cess": 378016,
+"total": 9828421
+},
+"old": {
+"net_salary_entered": 26676080,
+"taxable_income": 26405260,
+"tax_before_rebate": 7721578,
+"rebate": 0,
+"surcharge": 1930394,
+"cess": 386078,
+"total": 10038050.5
+}
+}
+},
+"mix-35": {
+"2024-25": {
+"new": {
+"net_salary_entered": 33908628,
+"taxable_income": 33833628,
+"tax_before_rebate": 9840088,
+"rebate": 0,
+"surcharge": 2460022,
+"cess": 492004,
+"total": 12792114
+},
+"old": {
+"net_salary_entered": 33908628,
+"taxable_income": 33635609,
+"tax_before_rebate": 9900682,
+"rebate": 0,
+"surcharge": 2475170,
+"cess": 495034,
+"total": 12870886.5
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 33908628,
+"taxable_income": 33833628,
+"tax_before_rebate": 9730088,
+"rebate": 0,
+"surcharge": 2432522,
+"cess": 486504,
+"total": 12649114
+},
+"old": {
+"net_salary_entered": 33908628,
+"taxable_income": 33635609,
+"tax_before_rebate": 9900682,
+"rebate": 0,
+"surcharge": 2475170,
+"cess": 495034,
+"total": 12870886.5
+}
+},
+"official_hra_exemption": 0
+},
+"mix-36": {
+"2024-25": {
+"new": {
+"net_salary_entered": 65713799,
+"taxable_income": 65638799,
+"tax_before_rebate": 19381639,
+"rebate": 0,
+"surcharge": 4845409,
+"cess": 969081,
+"total": 25196129.75
+},
+"old": {
+"net_salary_entered": 65713799,
+"taxable_income": 65532184,
+"tax_before_rebate": 19472155,
+"rebate": 0,
+"surcharge": 7204697,
+"cess": 1067074,
+"total": 27743926.35
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 65713799,
+"taxable_income": 65638799,
+"tax_before_rebate": 19271639,
+"rebate": 0,
+"surcharge": 4817909,
+"cess": 963581,
+"total": 25053129.75
+},
+"old": {
+"net_salary_entered": 65713799,
+"taxable_income": 65532184,
+"tax_before_rebate": 19472155,
+"rebate": 0,
+"surcharge": 7204697,
+"cess": 1067074,
+"total": 27743926.35
+}
+}
+},
+"mix-37": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1977280,
+"taxable_income": 1902280,
+"tax_before_rebate": 260684,
+"rebate": 0,
+"surcharge": 0,
+"cess": 10427,
+"total": 271111
+},
+"old": {
+"net_salary_entered": 1960436,
+"taxable_income": 1620231,
+"tax_before_rebate": 296069,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11842,
+"total": 307911
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1977280,
+"taxable_income": 1902280,
+"tax_before_rebate": 180456,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7218,
+"total": 187674
+},
+"old": {
+"net_salary_entered": 1960436,
+"taxable_income": 1620231,
+"tax_before_rebate": 296069,
+"rebate": 0,
+"surcharge": 0,
+"cess": 11842,
+"total": 307911
+}
+},
+"official_hra_exemption": 16843.8
+},
+"mix-38": {
+"2024-25": {
+"new": {
+"net_salary_entered": 37847730,
+"taxable_income": 37772730,
+"tax_before_rebate": 11021819,
+"rebate": 0,
+"surcharge": 2755454,
+"cess": 551090,
+"total": 14328363.75
+},
+"old": {
+"net_salary_entered": 35251594,
+"taxable_income": 34989071,
+"tax_before_rebate": 10296721,
+"rebate": 0,
+"surcharge": 2574180,
+"cess": 514836,
+"total": 13385737.25
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 37847730,
+"taxable_income": 37772730,
+"tax_before_rebate": 10911819,
+"rebate": 0,
+"surcharge": 2727954,
+"cess": 545590,
+"total": 14185363.75
+},
+"old": {
+"net_salary_entered": 35251594,
+"taxable_income": 34989071,
+"tax_before_rebate": 10296721,
+"rebate": 0,
+"surcharge": 2574180,
+"cess": 514836,
+"total": 13385737.25
+}
+},
+"official_hra_exemption": 2596135.5
+},
+"mix-39": {
+"2024-25": {
+"new": {
+"net_salary_entered": 912063,
+"taxable_income": 837063,
+"tax_before_rebate": 33706,
+"rebate": 0,
+"surcharge": 0,
+"cess": 1348,
+"total": 35054
+},
+"old": {
+"net_salary_entered": 797234,
+"taxable_income": 320343,
+"tax_before_rebate": 3517,
+"rebate": 3517,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 912063,
+"taxable_income": 837063,
+"tax_before_rebate": 23706,
+"rebate": 23706,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 797234,
+"taxable_income": 320343,
+"tax_before_rebate": 3517,
+"rebate": 3517,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"official_hra_exemption": 114829.2
+},
+"mix-40": {
+"2024-25": {
+"new": {
+"net_salary_entered": 40709806,
+"taxable_income": 40634806,
+"tax_before_rebate": 11880441,
+"rebate": 0,
+"surcharge": 2970110,
+"cess": 594022,
+"total": 15444573.25
+},
+"old": {
+"net_salary_entered": 38373825,
+"taxable_income": 38072220,
+"tax_before_rebate": 11234166,
+"rebate": 0,
+"surcharge": 2808541,
+"cess": 561708,
+"total": 14604415.5
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 40709806,
+"taxable_income": 40634806,
+"tax_before_rebate": 11770441,
+"rebate": 0,
+"surcharge": 2942610,
+"cess": 588522,
+"total": 15301573.25
+},
+"old": {
+"net_salary_entered": 38373825,
+"taxable_income": 38072220,
+"tax_before_rebate": 11234166,
+"rebate": 0,
+"surcharge": 2808541,
+"cess": 561708,
+"total": 14604415.5
+}
+},
+"official_hra_exemption": 2335980.7
+},
+"mix-41": {
+"2024-25": {
+"new": {
+"net_salary_entered": 486628,
+"taxable_income": 411628,
+"tax_before_rebate": 5581,
+"rebate": 5581,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 451846,
+"taxable_income": 245769,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 486628,
+"taxable_income": 411628,
+"tax_before_rebate": 581,
+"rebate": 581,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 451846,
+"taxable_income": 245769,
+"tax_before_rebate": 0,
+"rebate": 0,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"official_hra_exemption": 34781.8
+},
+"mix-42": {
+"2024-25": {
+"new": {
+"net_salary_entered": 19597990,
+"taxable_income": 19522990,
+"tax_before_rebate": 5546897,
+"rebate": 0,
+"surcharge": 832034,
+"cess": 255157,
+"total": 6634088
+},
+"old": {
+"net_salary_entered": 16853200,
+"taxable_income": 16687370,
+"tax_before_rebate": 4818711,
+"rebate": 0,
+"surcharge": 722806,
+"cess": 221660,
+"total": 5763177
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 19597990,
+"taxable_income": 19522990,
+"tax_before_rebate": 5436897,
+"rebate": 0,
+"surcharge": 815534,
+"cess": 250097,
+"total": 6502528
+},
+"old": {
+"net_salary_entered": 16853200,
+"taxable_income": 16687370,
+"tax_before_rebate": 4818711,
+"rebate": 0,
+"surcharge": 722806,
+"cess": 221660,
+"total": 5763177
+}
+},
+"official_hra_exemption": 2744790.4
+},
+"mix-43": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1087350,
+"taxable_income": 1012350,
+"tax_before_rebate": 51852,
+"rebate": 0,
+"surcharge": 0,
+"cess": 2074,
+"total": 53926
+},
+"old": {
+"net_salary_entered": 857726,
+"taxable_income": 328040,
+"tax_before_rebate": 1402,
+"rebate": 1402,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1087350,
+"taxable_income": 1012350,
+"tax_before_rebate": 41235,
+"rebate": 41235,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+},
+"old": {
+"net_salary_entered": 857726,
+"taxable_income": 328040,
+"tax_before_rebate": 1402,
+"rebate": 1402,
+"surcharge": 0,
+"cess": 0,
+"total": 0
+}
+},
+"official_hra_exemption": 229623.5
+},
+"mix-44": {
+"2024-25": {
+"new": {
+"net_salary_entered": 1800698,
+"taxable_income": 1725698,
+"tax_before_rebate": 207709,
+"rebate": 0,
+"surcharge": 0,
+"cess": 8308,
+"total": 216017
+},
+"old": {
+"net_salary_entered": 1557604,
+"taxable_income": 1281481,
+"tax_before_rebate": 196944,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7877,
+"total": 204821
+}
+},
+"2025-26": {
+"new": {
+"net_salary_entered": 1800698,
+"taxable_income": 1725698,
+"tax_before_rebate": 145139,
+"rebate": 0,
+"surcharge": 0,
+"cess": 5805,
+"total": 150944
+},
+"old": {
+"net_salary_entered": 1557604,
+"taxable_income": 1281481,
+"tax_before_rebate": 196944,
+"rebate": 0,
+"surcharge": 0,
+"cess": 7877,
+"total": 204821
+}
+},
+"official_hra_exemption": 243094
+}
+}
