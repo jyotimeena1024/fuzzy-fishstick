@@ -1,0 +1,2013 @@
+{
+ "cpu_usd_per_hour": 0.05,
+ "a": {
+  "cases": 247,
+  "hra_checked": 47,
+  "engine": {
+   "2024-25": {
+    "checked": 494,
+    "correct": 494,
+    "loud": 0,
+    "silent": 0,
+    "untraced": 0,
+    "same_10_of_10": true,
+    "latency_us": 26.112955406700312,
+    "usd_per_1000": 3.6267993620417093e-07
+   },
+   "2025-26": {
+    "checked": 494,
+    "correct": 494,
+    "loud": 0,
+    "silent": 0,
+    "untraced": 0,
+    "same_10_of_10": true,
+    "latency_us": 28.420242986185592,
+    "usd_per_1000": 3.947255970303554e-07
+   }
+  },
+  "compiled": {
+   "2024-25": {
+    "checked": 494,
+    "correct": 494,
+    "loud": 0,
+    "silent": 0,
+    "untraced": 0,
+    "same_10_of_10": true,
+    "latency_us": 9.393117410368344,
+    "usd_per_1000": 1.3045996403289364e-07
+   },
+   "2025-26": {
+    "checked": 494,
+    "correct": 494,
+    "loud": 0,
+    "silent": 0,
+    "untraced": 0,
+    "same_10_of_10": true,
+    "latency_us": 8.410931119944161,
+    "usd_per_1000": 1.1681848777700224e-07
+   }
+  },
+  "query": {
+   "2024-25": {
+    "checked": 120,
+    "traced": 105,
+    "correct": 61,
+    "silent": 59,
+    "within_1pct": 3,
+    "other_years_answer": 0,
+    "both_right": 22,
+    "requests": 60,
+    "p50_s": 2.676,
+    "p95_s": 11.415,
+    "usd_per_1000": 1.8224716666666667,
+    "misses": [
+     [
+      "new-threshold-3L-1",
+      "old",
+      3900,
+      0
+     ],
+     [
+      "new-threshold-12L+1",
+      "new",
+      7280,
+      83200
+     ],
+     [
+      "new-threshold-16L-1",
+      "new",
+      176799,
+      176798
+     ],
+     [
+      "new-threshold-24L+1",
+      "new",
+      469040,
+      426400
+     ],
+     [
+      "new-threshold-24L+1",
+      "old",
+      645840,
+      561600
+     ],
+     [
+      "new-threshold-100L-1",
+      "new",
+      3174597,
+      3077357
+     ],
+     [
+      "new-threshold-100L-1",
+      "old",
+      3229159,
+      3243498
+     ],
+     [
+      "new-threshold-200L+1",
+      "new",
+      7410000,
+      6805241
+     ],
+     [
+      "new-threshold-200L+1",
+      "old",
+      7410974,
+      6977751
+     ],
+     [
+      "new-rebate-relief-725000",
+      "new",
+      20800,
+      23400
+     ],
+     [
+      "new-rebate-relief-1270589",
+      "new",
+      82242,
+      97881
+     ],
+     [
+      "old-threshold-1000000+1-age45",
+      "new",
+      26000,
+      49400
+     ],
+     [
+      "old-surcharge-500L+1-age45",
+      "new",
+      11990497,
+      19087250
+     ],
+     [
+      "old-surcharge-500L+1-age45",
+      "old",
+      15600002,
+      19256251
+     ],
+     [
+      "old-threshold-1000000+1-age65",
+      "new",
+      43930,
+      49400
+     ],
+     [
+      "old-surcharge-500L+1-age65",
+      "new",
+      15263820,
+      19087250
+     ],
+     [
+      "old-surcharge-500L+1-age65",
+      "old",
+      15272400,
+      19253001
+     ],
+     [
+      "old-surcharge-50L+1-age82",
+      "new",
+      1507220,
+      1229800
+     ],
+     [
+      "old-surcharge-50L+1-age82",
+      "old",
+      1456000,
+      1352001
+     ],
+     [
+      "old-surcharge-50L-1",
+      "new",
+      1333798,
+      1229798
+     ],
+     [
+      "old-surcharge-50L-1",
+      "old",
+      1336398,
+      1364998
+     ],
+     [
+      "old-surcharge-200L-1",
+      "new",
+      3527024,
+      6796267
+     ],
+     [
+      "old-surcharge-200L-1",
+      "old",
+      5747497,
+      6951747
+     ],
+     [
+      "surcharge-relief-5050000",
+      "new",
+      1464682,
+      1263600
+     ],
+     [
+      "surcharge-relief-5050000",
+      "old",
+      1456000,
+      1417000
+     ],
+     [
+      "surcharge-relief-20500000",
+      "new",
+      7738250,
+      7299240
+     ],
+     [
+      "surcharge-relief-20500000",
+      "old",
+      7751250,
+      7471750
+     ],
+     [
+      "surcharge-relief-60000000",
+      "new",
+      17560580,
+      22987250
+     ],
+     [
+      "surcharge-relief-60000000",
+      "old",
+      19242950,
+      25379250
+     ],
+     [
+      "age-61",
+      "new",
+      28080,
+      33800
+     ],
+     [
+      "80D-self-senior-24999",
+      "old",
+      241800,
+      247000
+     ],
+     [
+      "80D-self-25000",
+      "new",
+      117000,
+      130000
+     ],
+     [
+      "80D-self-25000",
+      "old",
+      236600,
+      249600
+     ],
+     [
+      "80D-spouse-senior-50000",
+      "old",
+      249600,
+      241800
+     ],
+     [
+      "80D-self-senior-50001",
+      "old",
+      244600,
+      239200
+     ],
+     [
+      "80D-max-both-senior",
+      "new",
+      371800,
+      278200
+     ],
+     [
+      "80D-max-both-senior",
+      "old",
+      355680,
+      379600
+     ],
+     [
+      "24b-500000",
+      "old",
+      286680,
+      288600
+     ],
+     [
+      "24b-30k-200000",
+      "new",
+      223080,
+      215800
+     ],
+     [
+      "24b-30k-200000",
+      "old",
+      286680,
+      341640
+     ],
+     [
+      "old-rebate-via-80C+0",
+      "old",
+      44200,
+      0
+     ],
+     [
+      "hra-600000-100000-300000-metro",
+      "new",
+      28080,
+      33800
+     ],
+     [
+      "hra-600000-240000-60000-metro",
+      "new",
+      26000,
+      48360
+     ],
+     [
+      "hra-600000-300000-360000-metro",
+      "old",
+      132600,
+      65000
+     ],
+     [
+      "mix-06",
+      "new",
+      564330,
+      389321
+     ],
+     [
+      "mix-06",
+      "old",
+      149339,
+      305995
+     ],
+     [
+      "mix-11",
+      "new",
+      876731,
+      797462
+     ],
+     [
+      "mix-11",
+      "old",
+      983968,
+      911749
+     ],
+     [
+      "mix-15",
+      "new",
+      27977,
+      30100
+     ],
+     [
+      "mix-15",
+      "old",
+      60032,
+      52122
+     ],
+     [
+      "mix-19",
+      "new",
+      8986560,
+      9078295
+     ],
+     [
+      "mix-19",
+      "old",
+      8921787,
+      6487728
+     ],
+     [
+      "mix-31",
+      "new",
+      17827918,
+      17396398
+     ],
+     [
+      "mix-31",
+      "old",
+      13356058,
+      14222982
+     ],
+     [
+      "mix-36",
+      "new",
+      17462459,
+      25196129
+     ],
+     [
+      "mix-36",
+      "old",
+      22209909,
+      27743926
+     ],
+     [
+      "mix-40",
+      "new",
+      15652573,
+      15444573
+     ],
+     [
+      "mix-40",
+      "old",
+      14878747,
+      14604415
+     ],
+     [
+      "mix-44",
+      "old",
+      201049,
+      204821
+     ]
+    ]
+   },
+   "2025-26": {
+    "checked": 120,
+    "traced": 99,
+    "correct": 66,
+    "both_right": 28,
+    "silent": 54,
+    "within_1pct": 8,
+    "other_years_answer": 0,
+    "requests": 60,
+    "p50_s": 3.9085,
+    "p95_s": 11.88,
+    "usd_per_1000": 1.9654049999999998,
+    "misses": [
+     [
+      "new-threshold-24L+1",
+      "old",
+      561200,
+      561600
+     ],
+     [
+      "new-threshold-100L-1",
+      "new",
+      2722520,
+      2951517
+     ],
+     [
+      "new-threshold-100L-1",
+      "old",
+      3149120,
+      3243498
+     ],
+     [
+      "new-threshold-200L+1",
+      "new",
+      209600,
+      6673681
+     ],
+     [
+      "new-threshold-200L+1",
+      "old",
+      7453560,
+      6977751
+     ],
+     [
+      "new-rebate-relief-1270589",
+      "new",
+      72800,
+      73411
+     ],
+     [
+      "new-rebate-relief-1270589",
+      "old",
+      209224,
+      209223
+     ],
+     [
+      "old-surcharge-500L+1-age45",
+      "new",
+      9353480,
+      18944250
+     ],
+     [
+      "old-surcharge-500L+1-age45",
+      "old",
+      556130,
+      19256251
+     ],
+     [
+      "old-surcharge-500L+1-age65",
+      "new",
+      9351420,
+      18944250
+     ],
+     [
+      "old-surcharge-500L+1-age65",
+      "old",
+      8234360,
+      19253001
+     ],
+     [
+      "old-surcharge-50L+1-age82",
+      "new",
+      1310130,
+      1115400
+     ],
+     [
+      "old-surcharge-50L+1-age82",
+      "old",
+      1622400,
+      1352001
+     ],
+     [
+      "old-surcharge-50L-1",
+      "new",
+      1266198,
+      1115398
+     ],
+     [
+      "old-surcharge-50L-1",
+      "old",
+      1468998,
+      1364998
+     ],
+     [
+      "old-surcharge-200L-1",
+      "new",
+      321746,
+      6664707
+     ],
+     [
+      "old-surcharge-200L-1",
+      "old",
+      3690497,
+      6951747
+     ],
+     [
+      "surcharge-relief-5050000",
+      "new",
+      1380580,
+      1149200
+     ],
+     [
+      "surcharge-relief-5050000",
+      "old",
+      1433300,
+      1417000
+     ],
+     [
+      "surcharge-relief-20500000",
+      "new",
+      418796,
+      7167680
+     ],
+     [
+      "surcharge-relief-20500000",
+      "old",
+      7655350,
+      7471750
+     ],
+     [
+      "surcharge-relief-60000000",
+      "new",
+      13827218,
+      22844250
+     ],
+     [
+      "surcharge-relief-60000000",
+      "old",
+      23410769,
+      25379250
+     ],
+     [
+      "age-61",
+      "new",
+      23400,
+      0
+     ],
+     [
+      "80C-149999",
+      "old",
+      226200,
+      210600
+     ],
+     [
+      "80D-self-senior-24999",
+      "new",
+      74860,
+      97500
+     ],
+     [
+      "80D-self-senior-24999",
+      "old",
+      249600,
+      247000
+     ],
+     [
+      "80D-self-25000",
+      "new",
+      74100,
+      97500
+     ],
+     [
+      "80D-parents-25001",
+      "new",
+      74880,
+      97500
+     ],
+     [
+      "80D-parents-25001",
+      "old",
+      249598,
+      249600
+     ],
+     [
+      "80D-spouse-senior-49999",
+      "new",
+      75450,
+      97500
+     ],
+     [
+      "80D-spouse-senior-49999",
+      "old",
+      249600,
+      241800
+     ],
+     [
+      "80D-spouse-senior-50000",
+      "new",
+      74860,
+      97500
+     ],
+     [
+      "80D-spouse-senior-50000",
+      "old",
+      249600,
+      241800
+     ],
+     [
+      "80D-self-senior-50001",
+      "new",
+      74880,
+      97500
+     ],
+     [
+      "80D-self-senior-50001",
+      "old",
+      254800,
+      239200
+     ],
+     [
+      "80D-max-both-senior",
+      "old",
+      376480,
+      379600
+     ],
+     [
+      "24b-30k-200000",
+      "old",
+      288600,
+      341640
+     ],
+     [
+      "hra-600000-100000-300000-metro",
+      "new",
+      23400,
+      0
+     ],
+     [
+      "mix-06",
+      "old",
+      335168,
+      305995
+     ],
+     [
+      "mix-11",
+      "new",
+      752541,
+      683062
+     ],
+     [
+      "mix-11",
+      "old",
+      1144170,
+      911749
+     ],
+     [
+      "mix-15",
+      "old",
+      60029,
+      52122
+     ],
+     [
+      "mix-19",
+      "new",
+      515570,
+      8935295
+     ],
+     [
+      "mix-19",
+      "old",
+      9122779,
+      6487728
+     ],
+     [
+      "mix-27",
+      "old",
+      15753,
+      0
+     ],
+     [
+      "mix-31",
+      "new",
+      8735678,
+      17253398
+     ],
+     [
+      "mix-31",
+      "old",
+      12957962,
+      14222982
+     ],
+     [
+      "mix-36",
+      "new",
+      15939593,
+      25053129
+     ],
+     [
+      "mix-36",
+      "old",
+      27850336,
+      27743926
+     ],
+     [
+      "mix-40",
+      "new",
+      15223573,
+      15301573
+     ],
+     [
+      "mix-40",
+      "old",
+      16769174,
+      14604415
+     ],
+     [
+      "mix-44",
+      "new",
+      150946,
+      150944
+     ],
+     [
+      "mix-44",
+      "old",
+      186409,
+      204821
+     ]
+    ]
+   }
+  },
+  "compile_trials": {
+   "2024-25": [
+    {
+     "latency_s": 261.206,
+     "usd": 0.1677555,
+     "checked": 494,
+     "silent": 0,
+     "loud": 0,
+     "untraced": 0,
+     "examples": []
+    },
+    {
+     "latency_s": 74.969,
+     "usd": 0.165243,
+     "checked": 494,
+     "silent": 0,
+     "loud": 0,
+     "untraced": 0,
+     "examples": []
+    },
+    {
+     "latency_s": 89.652,
+     "usd": 0.1939605,
+     "checked": 494,
+     "silent": 0,
+     "loud": 0,
+     "untraced": 0,
+     "examples": []
+    }
+   ],
+   "2025-26": [
+    {
+     "latency_s": 228.603,
+     "usd": 0.3210765,
+     "refused": "NameError: name 'bool' is not defined"
+    },
+    {
+     "latency_s": 210.329,
+     "usd": 0.311499,
+     "checked": 494,
+     "silent": 0,
+     "loud": 0,
+     "untraced": 0,
+     "examples": []
+    },
+    {
+     "latency_s": 182.234,
+     "usd": 0.2607315,
+     "checked": 494,
+     "silent": 0,
+     "loud": 0,
+     "untraced": 0,
+     "examples": []
+    }
+   ]
+  },
+  "cross_check": {
+   "2024-25": 0,
+   "2025-26": 0
+  },
+  "query_high": {
+   "checked": 40,
+   "traced": 39,
+   "correct": 32,
+   "both_right": 15,
+   "silent": 8,
+   "within_1pct": 2,
+   "other_years_answer": 0,
+   "requests": 20,
+   "p50_s": 16.4935,
+   "p95_s": 28.444,
+   "usd_per_1000": 16.393434999999997,
+   "misses": [
+    [
+     "old-surcharge-100L+1-age45",
+     "new",
+     363220,
+     3068780
+    ],
+    [
+     "old-surcharge-100L+1-age45",
+     "old",
+     134550,
+     3217501
+    ],
+    [
+     "old-surcharge-200L-1",
+     "new",
+     1952467,
+     6796267
+    ],
+    [
+     "surcharge-relief-60000000",
+     "new",
+     22987750,
+     22987250
+    ],
+    [
+     "mix-05",
+     "new",
+     536489,
+     4596054
+    ],
+    [
+     "mix-05",
+     "old",
+     1436382,
+     4665582
+    ],
+    [
+     "mix-31",
+     "new",
+     12131398,
+     17396398
+    ],
+    [
+     "mix-31",
+     "old",
+     14224423,
+     14222982
+    ]
+   ]
+  },
+  "query_low_same_20": {
+   "checked": 40,
+   "traced": 32,
+   "correct": 18,
+   "silent": 22,
+   "within_1pct": 3,
+   "other_years_answer": 0,
+   "both_right": 6,
+   "requests": 20,
+   "p50_s": 3.982,
+   "p95_s": 11.415,
+   "usd_per_1000": 1.89456,
+   "misses": [
+    [
+     "new-threshold-3L-1",
+     "old",
+     3900,
+     0
+    ],
+    [
+     "new-threshold-20L+1",
+     "new",
+     310960,
+     301600
+    ],
+    [
+     "new-threshold-20L+1",
+     "old",
+     480480,
+     436800
+    ],
+    [
+     "new-threshold-500L-1",
+     "new",
+     18648497,
+     19096997
+    ],
+    [
+     "new-threshold-500L-1",
+     "old",
+     18631625,
+     19282248
+    ],
+    [
+     "old-surcharge-100L+1-age45",
+     "new",
+     3080220,
+     3068780
+    ],
+    [
+     "old-surcharge-100L+1-age45",
+     "old",
+     3108000,
+     3217501
+    ],
+    [
+     "old-surcharge-200L-1",
+     "new",
+     3527024,
+     6796267
+    ],
+    [
+     "old-surcharge-200L-1",
+     "old",
+     5747497,
+     6951747
+    ],
+    [
+     "surcharge-relief-60000000",
+     "new",
+     17560580,
+     22987250
+    ],
+    [
+     "surcharge-relief-60000000",
+     "old",
+     19242950,
+     25379250
+    ],
+    [
+     "80D-self-senior-24999",
+     "old",
+     241800,
+     247000
+    ],
+    [
+     "80D-parents-senior-25001",
+     "old",
+     249600,
+     249598
+    ],
+    [
+     "80D-spouse-senior-50001",
+     "old",
+     249598,
+     241800
+    ],
+    [
+     "hra-600000-240000-59999-other",
+     "new",
+     23920,
+     48360
+    ],
+    [
+     "mix-05",
+     "new",
+     4593058,
+     4596054
+    ],
+    [
+     "mix-05",
+     "old",
+     5640579,
+     4665582
+    ],
+    [
+     "mix-18",
+     "new",
+     9592315,
+     10197756
+    ],
+    [
+     "mix-18",
+     "old",
+     6512875,
+     10314576
+    ],
+    [
+     "mix-31",
+     "new",
+     17827918,
+     17396398
+    ],
+    [
+     "mix-31",
+     "old",
+     13356058,
+     14222982
+    ],
+    [
+     "mix-44",
+     "old",
+     201049,
+     204821
+    ]
+   ]
+  },
+  "repeats": {
+   "new-rebate-relief-722222": {
+    "distinct_answers": 7,
+    "correct": 0
+   },
+   "hra-600000-400000-480000-metro": {
+    "distinct_answers": 4,
+    "correct": 0
+   },
+   "mix-03": {
+    "distinct_answers": 10,
+    "correct": 0
+   },
+   "surcharge-relief-10300000": {
+    "distinct_answers": 9,
+    "correct": 0
+   },
+   "age-80": {
+    "distinct_answers": 5,
+    "correct": 0
+   }
+  },
+  "parser": {
+   "exact": 24,
+   "asked_right": 26,
+   "right": 50,
+   "silent": 0,
+   "wrong": [],
+   "p50_s": 2.4379999999999997,
+   "usd_per_1000": 0.693904
+  },
+  "regex_parser": {
+   "exact": 16,
+   "wrong_silent": 1,
+   "over_asked": 7,
+   "asked_right": 17,
+   "asked_wrong": 2,
+   "guessed_silent": 7,
+   "right": 33,
+   "silent": 8,
+   "wrong": [
+    [
+     "en05",
+     "wrong_silent",
+     []
+    ],
+    [
+     "en06",
+     "over_asked",
+     [
+      "age"
+     ]
+    ],
+    [
+     "en07",
+     "over_asked",
+     [
+      "parents_senior"
+     ]
+    ],
+    [
+     "en08",
+     "over_asked",
+     [
+      "age"
+     ]
+    ],
+    [
+     "en11",
+     "over_asked",
+     [
+      "gross_salary",
+      "age"
+     ]
+    ],
+    [
+     "en14",
+     "over_asked",
+     [
+      "gross_salary",
+      "parents_senior"
+     ]
+    ],
+    [
+     "hi03",
+     "over_asked",
+     [
+      "age"
+     ]
+    ],
+    [
+     "hi05",
+     "over_asked",
+     [
+      "family_senior"
+     ]
+    ],
+    [
+     "in12",
+     "asked_wrong",
+     [
+      "family_senior"
+     ]
+    ],
+    [
+     "in16",
+     "guessed_silent",
+     []
+    ],
+    [
+     "co02",
+     "guessed_silent",
+     []
+    ],
+    [
+     "co04",
+     "guessed_silent",
+     []
+    ],
+    [
+     "co05",
+     "guessed_silent",
+     []
+    ],
+    [
+     "co06",
+     "guessed_silent",
+     []
+    ],
+    [
+     "co07",
+     "asked_wrong",
+     [
+      "family_senior"
+     ]
+    ],
+    [
+     "co08",
+     "guessed_silent",
+     []
+    ],
+    [
+     "co09",
+     "guessed_silent",
+     []
+    ]
+   ],
+   "p50_s": 0,
+   "usd_per_1000": 0
+  },
+  "stale": {
+   "checked": 494,
+   "silently_wrong": 192,
+   "loud": 0
+  },
+  "partial": [
+   {
+    "updated": [
+     "slabs"
+    ],
+    "forgot": [
+     "rebate limit",
+     "rebate cap"
+    ],
+    "refused_at_load": false,
+    "suite_failures": 50
+   },
+   {
+    "updated": [
+     "rebate limit"
+    ],
+    "forgot": [
+     "slabs",
+     "rebate cap"
+    ],
+    "refused_at_load": true,
+    "suite_failures": 182
+   },
+   {
+    "updated": [
+     "rebate cap"
+    ],
+    "forgot": [
+     "slabs",
+     "rebate limit"
+    ],
+    "refused_at_load": false,
+    "suite_failures": 192
+   },
+   {
+    "updated": [
+     "slabs",
+     "rebate limit"
+    ],
+    "forgot": [
+     "rebate cap"
+    ],
+    "refused_at_load": true,
+    "suite_failures": 27
+   },
+   {
+    "updated": [
+     "slabs",
+     "rebate cap"
+    ],
+    "forgot": [
+     "rebate limit"
+    ],
+    "refused_at_load": false,
+    "suite_failures": 50
+   },
+   {
+    "updated": [
+     "rebate limit",
+     "rebate cap"
+    ],
+    "forgot": [
+     "slabs"
+    ],
+    "refused_at_load": true,
+    "suite_failures": 145
+   }
+  ],
+  "times": {
+   "note": "Wall-clock seconds measured on 17 Dec 2026 while a coding agent made the edits. A person would be slower; compare the steps, not the seconds.",
+   "A_edit_rules_json_and_run_tests_s": 5.9,
+   "B_and_C_edit_rule_text_s": 9.5
+  }
+ },
+ "b": {
+  "rows": 3224723,
+  "issues": [
+   {
+    "issue": "Broken characters in the resolution text",
+    "rows": 75826,
+    "share": 0.02351395763295018,
+    "example": "\"rtment of Transportation\\xe2\\x80\\x99s website. Ple\"",
+    "note": "9 templates"
+   },
+   {
+    "issue": "Status Closed, text says the complaint is still open",
+    "rows": 69289,
+    "share": 0.02148680677379111,
+    "example": "#56412505: \"... another tenant for a building-wide condition. The original complaint is still open\"",
+    "note": "HPD 69,289"
+   },
+   {
+    "issue": "Closed in the same second it was created",
+    "rows": 62611,
+    "share": 0.019415931228821823,
+    "example": "#56412696: both 2023-01-01T22:26:23",
+    "note": "DOHMH 30,942, DOB 12,651, DOT 12,324. Drags down average resolution time"
+   },
+   {
+    "issue": "No coordinates",
+    "rows": 48579,
+    "share": 0.015064549730317922,
+    "example": "#56408061 (DOT)",
+    "note": "DOT 26,635, NYPD 9,614, DSNY 7,535"
+   },
+   {
+    "issue": "No resolution text",
+    "rows": 45855,
+    "share": 0.014219826012962974,
+    "example": "#56412534 (DSNY)",
+    "note": "HPD 13,612, EDC 13,600, DSNY 6,584"
+   },
+   {
+    "issue": "No descriptor",
+    "rows": 39318,
+    "share": 0.012192675153803909,
+    "example": "#56412729: Homeless Person Assistance",
+    "note": "DHS 39,317, DEP 1"
+   },
+   {
+    "issue": "No ZIP code",
+    "rows": 38520,
+    "share": 0.011945212038367327,
+    "example": "#56408061 (DOT)",
+    "note": "DHS 12,303, DOT 9,472, NYPD 9,222"
+   },
+   {
+    "issue": "One complaint type spelled in two cases",
+    "rows": 35292,
+    "share": 0.010944195827052432,
+    "example": "\"Elevator\" and \"ELEVATOR\"",
+    "note": "13 types split in any GROUP BY; minority spelling counted"
+   },
+   {
+    "issue": "Status Closed but no closed date",
+    "rows": 20251,
+    "share": 0.006279919236473954,
+    "example": "#56686328 (DSNY)",
+    "note": "DHS 20,137, DOT 103, DSNY 11"
+   },
+   {
+    "issue": "Same request filed again: every field equal except the key",
+    "rows": 20111,
+    "share": 0.006236504654818414,
+    "example": "#56411233: Traffic Signal Condition, DOT",
+    "note": "HPD 18,239, DEP 1,108, DOT 583"
+   },
+   {
+    "issue": "Closed date present but status is not Closed",
+    "rows": 6875,
+    "share": 0.0021319660634417283,
+    "example": "#56420192: Open, closed 2023-01-02",
+    "note": "DOT 3,935, DOB 1,482, DSNY 1,312"
+   },
+   {
+    "issue": "Borough \"Unspecified\"",
+    "rows": 5994,
+    "share": 0.0018587643031665044,
+    "example": "#56414169 (DOT, Ferry Complaint)",
+    "note": "NYPD 2,409, DOT 1,433, DSNY 748"
+   },
+   {
+    "issue": "Closed before it was created",
+    "rows": 4313,
+    "share": 0.0013374792191453344,
+    "example": "#56426495: created 2023-01-03T09:34, closed 2022-12-30T09:34",
+    "note": "DOT 3,837, HPD 319, NYPD 104"
+   },
+   {
+    "issue": "Status is \"Unspecified\"",
+    "rows": 1414,
+    "share": 0.00043848727472096054,
+    "example": "#56421800 (DSNY)",
+    "note": "DSNY 1,310, DPR 44, NYPD 20"
+   },
+   {
+    "issue": "Status not closed, text says the work is done",
+    "rows": 402,
+    "share": 0.00012466187018233814,
+    "example": "#56434801 is Pending: \"The Department of Transportation inspected this complaint and repaired the problem.\"",
+    "note": "DOT 401, DSNY 1"
+   },
+   {
+    "issue": "Placeholder ZIP (12345, N/A, na)",
+    "rows": 49,
+    "share": 1.5195103579439226e-05,
+    "example": "#56581119: \"12345\"",
+    "note": ""
+   },
+   {
+    "issue": "ZIP does not belong to the borough",
+    "rows": 30,
+    "share": 9.303124640472995e-06,
+    "example": "#56467342: 11370 in BRONX",
+    "note": "Marble Hill (10463, Manhattan) is legitimate and excluded"
+   }
+  ],
+  "cardinality": {
+   "rows": 3224723,
+   "distinct_resolution_texts": 794,
+   "distinct_complaint_descriptor_pairs": 1226,
+   "second_half_rows": 1710236,
+   "new_status_text_pairs_in_second_half": 132,
+   "new_complaint_descriptor_pairs_in_second_half": 118
+  },
+  "detectors": {
+   "rules": {
+    "schema_change": {
+     "detection": 1.0,
+     "found": 20,
+     "injected": 20,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 1536098974.8830705,
+     "usd_per_million_rows": 9.041662754801413e-09
+    },
+    "type_change": {
+     "detection": 1.0,
+     "found": 20,
+     "injected": 20,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 18918254.227605432,
+     "usd_per_million_rows": 7.341527776184699e-07
+    },
+    "date_format_switch": {
+     "detection": 1.0,
+     "found": 43898,
+     "injected": 43898,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 2854492.2580836816,
+     "usd_per_million_rows": 4.865624998476253e-06
+    },
+    "lat_lon_swapped": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 130753137.59688212,
+     "usd_per_million_rows": 1.0622222261089417e-07
+    },
+    "exact_duplicate": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 944778.6335349862,
+     "usd_per_million_rows": 1.4700680557224485e-05
+    },
+    "near_duplicate": {
+     "detection": 0.94,
+     "found": 940,
+     "injected": 1000,
+     "false_rows_per_100k": 230.0,
+     "false_batches": 1.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 108051.13887453888,
+     "usd_per_million_rows": 0.0001285399583341334
+    },
+    "null_spike": {
+     "detection": 0.3,
+     "found": 6,
+     "injected": 20,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.05,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 50898355.96169606,
+     "usd_per_million_rows": 2.7287500011475964e-07
+    },
+    "closed_before_created": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 1267428.7294361705,
+     "usd_per_million_rows": 1.0958319443387963e-05
+    },
+    "zip_borough_mismatch": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 3695477.8446048684,
+     "usd_per_million_rows": 3.7583472213656126e-06
+    },
+    "complaint_descriptor_mismatch": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 1350.0,
+     "false_batches": 0.95,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 400569.93090060004,
+     "usd_per_million_rows": 3.46728194441918e-05
+    },
+    "resolution_contradicts_status": {
+     "detection": 0.512,
+     "found": 512,
+     "injected": 1000,
+     "false_rows_per_100k": 6.0,
+     "false_batches": 0.25,
+     "by_kind": {
+      "known wording": 1.0,
+      "new wording": 0.0
+     },
+     "clarity": 3.0,
+     "rows_per_s": 336747.6174332203,
+     "usd_per_million_rows": 4.124420833250042e-05
+    },
+    "personal_data": {
+     "detection": 0.917,
+     "found": 917,
+     "injected": 1000,
+     "false_rows_per_100k": 10.0,
+     "false_batches": 0.3,
+     "by_kind": {
+      "email": 1.0,
+      "name": 0.7389937106918238,
+      "phone": 1.0
+     },
+     "clarity": 3.0,
+     "rows_per_s": 3632572.550061983,
+     "usd_per_million_rows": 3.823430557127318e-06
+    }
+   },
+   "stats": {
+    "schema_change": {
+     "detection": 1.0,
+     "found": 20,
+     "injected": 20,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 12345718082.87791,
+     "usd_per_million_rows": 1.1249964397090177e-09
+    },
+    "type_change": {
+     "detection": 1.0,
+     "found": 20,
+     "injected": 20,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 28951101.41790447,
+     "usd_per_million_rows": 4.797361139531454e-07
+    },
+    "date_format_switch": {
+     "detection": 1.0,
+     "found": 43898,
+     "injected": 43898,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 119005.13138084451,
+     "usd_per_million_rows": 0.00011670831944583268
+    },
+    "lat_lon_swapped": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 72181318.76945797,
+     "usd_per_million_rows": 1.924166685461791e-07
+    },
+    "exact_duplicate": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 2.0,
+     "rows_per_s": 137545.4897327053,
+     "usd_per_million_rows": 0.00010097669444399394
+    },
+    "near_duplicate": {
+     "detection": 0.914,
+     "found": 914,
+     "injected": 1000,
+     "false_rows_per_100k": 203.0,
+     "false_batches": 1.0,
+     "by_kind": {},
+     "clarity": 2.0,
+     "rows_per_s": 283424.13770047826,
+     "usd_per_million_rows": 4.900390277826874e-05
+    },
+    "null_spike": {
+     "detection": 0.95,
+     "found": 19,
+     "injected": 20,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.05,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 4124255.573162436,
+     "usd_per_million_rows": 3.367611110055198e-06
+    },
+    "closed_before_created": {
+     "detection": 0.991,
+     "found": 991,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 1087522.7426087605,
+     "usd_per_million_rows": 1.2771125002473127e-05
+    },
+    "zip_borough_mismatch": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 489187.0103222185,
+     "usd_per_million_rows": 2.839177777786972e-05
+    },
+    "complaint_descriptor_mismatch": {
+     "detection": 0.87,
+     "found": 870,
+     "injected": 1000,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "by_kind": {},
+     "clarity": 3.0,
+     "rows_per_s": 396769.5026836557,
+     "usd_per_million_rows": 3.500493055778659e-05
+    },
+    "resolution_contradicts_status": {
+     "detection": 0.255,
+     "found": 255,
+     "injected": 1000,
+     "false_rows_per_100k": 70.0,
+     "false_batches": 0.9,
+     "by_kind": {
+      "known wording": 0.498046875,
+      "new wording": 0.0
+     },
+     "clarity": 3.0,
+     "rows_per_s": 407718.93488977465,
+     "usd_per_million_rows": 3.406486110988125e-05
+    },
+    "personal_data": {
+     "detection": 1.0,
+     "found": 1000,
+     "injected": 1000,
+     "false_rows_per_100k": 1383.0,
+     "false_batches": 0.95,
+     "by_kind": {
+      "email": 1.0,
+      "name": 1.0,
+      "phone": 1.0
+     },
+     "clarity": 3.0,
+     "rows_per_s": 7732875.540614768,
+     "usd_per_million_rows": 1.7960833348398511e-06
+    }
+   }
+  },
+  "review": {
+   "by_problem": {
+    "schema_change": {
+     "detection": 1.0,
+     "found": 4,
+     "injected": 4,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": null
+    },
+    "type_change": {
+     "detection": 0.0,
+     "found": 0,
+     "injected": 4,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": null
+    },
+    "date_format_switch": {
+     "detection": 1.0,
+     "found": 12,
+     "injected": 12,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": 3.0
+    },
+    "lat_lon_swapped": {
+     "detection": 1.0,
+     "found": 12,
+     "injected": 12,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": 2.6666666666666665
+    },
+    "exact_duplicate": {
+     "detection": 0.4166666666666667,
+     "found": 5,
+     "injected": 12,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": 2.8
+    },
+    "near_duplicate": {
+     "detection": 0.25,
+     "found": 3,
+     "injected": 12,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": 3.0
+    },
+    "null_spike": {
+     "detection": 0.0,
+     "found": 0,
+     "injected": 4,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": null
+    },
+    "closed_before_created": {
+     "detection": 0.8333333333333334,
+     "found": 10,
+     "injected": 12,
+     "false_rows_per_100k": 129.19896640826875,
+     "false_batches": 0.25,
+     "clarity": 3.0
+    },
+    "zip_borough_mismatch": {
+     "detection": 0.4166666666666667,
+     "found": 5,
+     "injected": 12,
+     "false_rows_per_100k": 129.19896640826875,
+     "false_batches": 0.125,
+     "clarity": 3.0
+    },
+    "complaint_descriptor_mismatch": {
+     "detection": 0.0,
+     "found": 0,
+     "injected": 12,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": null
+    },
+    "resolution_contradicts_status": {
+     "detection": 0.5,
+     "found": 6,
+     "injected": 12,
+     "false_rows_per_100k": 64.59948320413437,
+     "false_batches": 0.0,
+     "clarity": 3.0
+    },
+    "personal_data": {
+     "detection": 0.75,
+     "found": 9,
+     "injected": 12,
+     "false_rows_per_100k": 0.0,
+     "false_batches": 0.0,
+     "clarity": 2.0
+    }
+   },
+   "usd_per_million_rows": 76.28113095238095,
+   "rows_per_s": 13.742556115437472,
+   "calls": 56,
+   "clean_rows": 1548
+  },
+  "judge": {
+   "complaint_descriptor_mismatch": {
+    "detection": 0.8933333333333333,
+    "found": 134,
+    "injected": 150,
+    "by_kind": {
+     "all": 0.8933333333333333
+    },
+    "false_rows_per_100k": 17334.412518548495,
+    "clean_values": 1005,
+    "clean_values_flagged": 77,
+    "usd_per_call": 1.2422943722943725e-05,
+    "p50_s": 0.742
+   },
+   "resolution_contradicts_status": {
+    "detection": 1.0,
+    "found": 150,
+    "injected": 150,
+    "by_kind": {
+     "new wording": 1.0,
+     "known wording": 1.0
+    },
+    "false_rows_per_100k": 956.3298334782318,
+    "clean_values": 605,
+    "clean_values_flagged": 28,
+    "usd_per_call": 2.630225165562914e-05,
+    "p50_s": 0.634
+   },
+   "personal_data": {
+    "detection": 0.88,
+    "found": 132,
+    "injected": 150,
+    "by_kind": {
+     "name": 1.0,
+     "email": 1.0,
+     "phone": 0.5909090909090909
+    },
+    "false_rows_per_100k": 0.0,
+    "clean_values": 605,
+    "clean_values_flagged": 0,
+    "usd_per_call": 2.673774834437086e-05,
+    "p50_s": 0.647
+   }
+  },
+  "pipeline": {
+   "by_problem": {
+    "schema_change": {
+     "detection": 1.0,
+     "found": 5,
+     "injected": 5,
+     "false_rows_per_100k": 0.0
+    },
+    "type_change": {
+     "detection": 1.0,
+     "found": 5,
+     "injected": 5,
+     "false_rows_per_100k": 0.0
+    },
+    "date_format_switch": {
+     "detection": 1.0,
+     "found": 13028,
+     "injected": 13028,
+     "false_rows_per_100k": 0.0
+    },
+    "lat_lon_swapped": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "exact_duplicate": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "near_duplicate": {
+     "detection": 0.952,
+     "found": 238,
+     "injected": 250,
+     "false_rows_per_100k": 230.0
+    },
+    "null_spike": {
+     "detection": 1.0,
+     "found": 5,
+     "injected": 5,
+     "false_rows_per_100k": 0.0
+    },
+    "closed_before_created": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "zip_borough_mismatch": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "complaint_descriptor_mismatch": {
+     "detection": 0.892,
+     "found": 223,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "resolution_contradicts_status": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 8.0
+    },
+    "personal_data": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 10.0
+    }
+   },
+   "any_false_rows_per_100k": 248.0,
+   "clean_batches_with_alert": 1.0,
+   "injected_rows": 300500,
+   "injected_calls": 269,
+   "injected_usd": 0.007194300000000001,
+   "clean_rows": 100000,
+   "clean_calls": 25,
+   "clean_usd": 0.000683,
+   "skipped": 12
+  },
+  "pipeline_no_llm": {
+   "by_problem": {
+    "schema_change": {
+     "detection": 1.0,
+     "found": 5,
+     "injected": 5,
+     "false_rows_per_100k": 0.0
+    },
+    "type_change": {
+     "detection": 1.0,
+     "found": 5,
+     "injected": 5,
+     "false_rows_per_100k": 0.0
+    },
+    "date_format_switch": {
+     "detection": 1.0,
+     "found": 13028,
+     "injected": 13028,
+     "false_rows_per_100k": 0.0
+    },
+    "lat_lon_swapped": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "exact_duplicate": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "near_duplicate": {
+     "detection": 0.952,
+     "found": 238,
+     "injected": 250,
+     "false_rows_per_100k": 230.0
+    },
+    "null_spike": {
+     "detection": 1.0,
+     "found": 5,
+     "injected": 5,
+     "false_rows_per_100k": 0.0
+    },
+    "closed_before_created": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "zip_borough_mismatch": {
+     "detection": 1.0,
+     "found": 250,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "complaint_descriptor_mismatch": {
+     "detection": 0.892,
+     "found": 223,
+     "injected": 250,
+     "false_rows_per_100k": 0.0
+    },
+    "resolution_contradicts_status": {
+     "detection": 0.52,
+     "found": 130,
+     "injected": 250,
+     "false_rows_per_100k": 6.0
+    },
+    "personal_data": {
+     "detection": 0.94,
+     "found": 235,
+     "injected": 250,
+     "false_rows_per_100k": 10.0
+    }
+   },
+   "any_false_rows_per_100k": 246.0,
+   "clean_batches_with_alert": 1.0,
+   "injected_rows": 300500,
+   "injected_calls": 0,
+   "injected_usd": 0,
+   "clean_rows": 100000,
+   "clean_calls": 0,
+   "clean_usd": 0,
+   "skipped": 12
+  },
+  "pipeline_speed": {
+   "rows_per_s": 54227.13240441586,
+   "batch_s": 0.11010970000643283
+  },
+  "replay": {
+   "rows": 1710236,
+   "flagged": {
+    "near_duplicate": 15306,
+    "closed_before_created": 1037,
+    "zip_borough_mismatch": 17,
+    "resolution_contradicts_status": 35169,
+    "personal_data": 165,
+    "complaint_descriptor_mismatch": 3,
+    "null_spike": 1
+   },
+   "llm_calls": 132,
+   "usd": 0.0035348000000000003,
+   "seconds_incl_cache_reads": 32.742555900040315,
+   "usd_per_million_rows": 0.002066849253553311
+  }
+ }
+}
