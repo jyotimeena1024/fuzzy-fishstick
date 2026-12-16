@@ -60,8 +60,12 @@ def load_source(source: str):
     return scope["compute"]
 
 
-def compile_rules(fy: str, sample: int = 0, model: str = llm.STRONG, text: str | None = None) -> tuple[str, dict]:
-    rec = llm.generate("a_compile", PROMPT.format(fy=fy, rules=text or rule_text(fy)), None, model, "high", sample)
+# Hydrogen's free quota (20 calls a day) ran out before the second year, so that year used 3.6 Flash.
+MODELS = {"2024-25": llm.STRONG, "2025-26": llm.FLASH36}
+
+
+def compile_rules(fy: str, sample: int = 0) -> tuple[str, dict]:
+    rec = llm.generate("a_compile", PROMPT.format(fy=fy, rules=rule_text(fy)), None, MODELS[fy], "high", sample)
     block = re.search(r"```(?:python)?\s*\n(.*?)```", rec["text"], re.S)
     return (block.group(1) if block else rec["text"]).strip() + "\n", rec
 

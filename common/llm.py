@@ -19,10 +19,11 @@ CACHE = ROOT / "llm_cache"
 BASE = "https://generativelanguage.googleapis.com/v1beta"
 
 FLASH, LITE, STRONG, DECIDE = "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-decision-2"
+FLASH36 = "gemini-3.6-flash"
 # USD per 1M tokens (input, output incl. thinking), paid tier, https://ai.google.dev/gemini-api/docs/pricing,
-# read 17 Dec 2026. 3.8 Flash uses the price that starts 1 Jan 2027 (it is half that until then).
-PRICES = {FLASH: (1.50, 7.50), LITE: (0.30, 2.50), STRONG: (1.50, 7.50), DECIDE: (0.10, 0.0)}
-MIN_GAP_S = {FLASH: 6.5, LITE: 4.5, STRONG: 13, DECIDE: 0.4}  # stay under free-tier requests per minute
+# read 17 Dec 2026. 3.6 and 3.8 Flash use the price that starts 1 Jan 2027 (it is half that until then).
+PRICES = {FLASH: (1.50, 7.50), FLASH36: (1.50, 7.50), LITE: (0.30, 2.50), STRONG: (1.50, 7.50), DECIDE: (0.10, 0.0)}
+MIN_GAP_S = {FLASH: 6.5, LITE: 4.5, STRONG: 13, FLASH36: 13, DECIDE: 0.4}  # stay under free-tier requests per minute
 
 _lock = threading.Lock()
 _mem: dict[str, dict] = {}
@@ -60,7 +61,7 @@ def _post(url: str, body: dict, model: str) -> tuple[dict, float]:
     key = _key()
     if not key:
         raise LLMUnavailable("Not in llm_cache and GEMINI_API_KEY is not set")
-    for attempt in range(8):
+    for attempt in range(20):
         with _lock:
             wait = _last.get(model, 0) + MIN_GAP_S[model] - time.time()
             _last[model] = time.time() + max(0, wait)
@@ -69,7 +70,7 @@ def _post(url: str, body: dict, model: str) -> tuple[dict, float]:
         try:
             r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=300)
         except requests.RequestException as e:
-            if attempt == 7:
+            if attempt == 19:
                 raise LLMUnavailable(f"network error: {type(e).__name__}") from None
             time.sleep(5 * (attempt + 1))
             continue
@@ -81,7 +82,7 @@ def _post(url: str, body: dict, model: str) -> tuple[dict, float]:
         if r.status_code not in (429, 500, 502, 503, 504):
             raise LLMUnavailable(f"HTTP {r.status_code} from {model}: {r.text[:400]}")
         delay = re.search(r'"retryDelay":\s*"([\d.]+)s"', r.text)
-        time.sleep(float(delay.group(1)) + 1 if delay else min(60, 5 * 2**attempt))
+        time.sleep(float(delay.group(1)) + 1 if delay else min(20, 3 * 2**attempt))
     raise LLMUnavailable(f"{model} kept failing: HTTP {r.status_code}")
 
 

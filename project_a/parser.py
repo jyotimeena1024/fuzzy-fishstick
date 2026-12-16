@@ -212,7 +212,7 @@ def build(facts: list[dict], not_covered: list[str], text: str) -> Parsed:
     return Parsed(p, [], notes)
 
 
-def parse(text: str, model: str = llm.FLASH, sample: int = 0) -> tuple[Parsed, dict]:
+def parse(text: str, model: str = llm.LITE, sample: int = 0) -> tuple[Parsed, dict]:
     rec = llm.generate("a_parse", PROMPT.format(text=text), SCHEMA, model, "low", sample)
     try:
         d = json.loads(rec["text"])

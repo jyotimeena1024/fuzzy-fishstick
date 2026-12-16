@@ -40,8 +40,8 @@ marginal relief as a negative number, cess), each with the rule heading it comes
 </taxpayer>"""
 
 
-def compute(p: TaxInput, fy: str, model: str = llm.FLASH, thinking: str = "low", sample: int = 0, purpose: str = "a_query") -> dict:
-    rec = llm.generate(purpose, prompt_for(p, fy), SCHEMA, model, thinking, sample)
+def compute(p: TaxInput, fy: str, model: str = llm.LITE, thinking: str = "low", sample: int = 0) -> dict:
+    rec = llm.generate(f"a_query_{model}", prompt_for(p, fy), SCHEMA, model, thinking, sample)
     try:
         answer = json.loads(rec["text"])
     except json.JSONDecodeError:
